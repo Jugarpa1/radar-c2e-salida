@@ -1,41 +1,41 @@
 {
- "generado": "2026-11-27T15:43:17+00:00",
+ "generado": "2026-11-30T17:40:30+00:00",
  "ejecucion": {
   "estado": "completa",
-  "inicio": "2026-11-27T15:30:22+00:00",
+  "inicio": "2026-11-30T17:21:04+00:00",
   "fuentes_no_completadas": [],
   "fuentes": {
    "boe": {
     "estado": "ok",
-    "desde": "2026-11-26",
-    "hasta": "2026-11-27",
+    "desde": "2026-11-27",
+    "hasta": "2026-11-30",
     "plazo_s": 180,
-    "anuncios": 35,
-    "segundos": 1.15,
-    "peticiones": 2,
-    "bytes": 746694,
+    "anuncios": 33,
+    "segundos": 1.96,
+    "peticiones": 4,
+    "bytes": 1081846,
     "detenida": true
    },
    "ted": {
     "estado": "ok",
-    "desde": "2026-11-26",
-    "hasta": "2026-11-27",
+    "desde": "2026-11-27",
+    "hasta": "2026-11-30",
     "plazo_s": 300,
-    "anuncios": 76,
-    "segundos": 6.72,
+    "anuncios": 67,
+    "segundos": 3.07,
     "peticiones": 6,
-    "bytes": 754364,
+    "bytes": 655332,
     "detenida": true
    },
    "bdns": {
     "estado": "ok",
-    "desde": "2026-11-26",
-    "hasta": "2026-11-27",
+    "desde": "2026-11-27",
+    "hasta": "2026-11-30",
     "plazo_s": 300,
-    "anuncios": 10,
-    "segundos": 24.48,
-    "peticiones": 13,
-    "bytes": 221550,
+    "anuncios": 32,
+    "segundos": 15.39,
+    "peticiones": 35,
+    "bytes": 312132,
     "detenida": true
    },
    "buzon": {
@@ -48,13 +48,13 @@
    },
    "placsp": {
     "estado": "ok",
-    "desde": "2026-11-26",
-    "hasta": "2026-11-27",
+    "desde": "2026-11-27",
+    "hasta": "2026-11-30",
     "plazo_s": 1200,
-    "anuncios": 1913,
-    "segundos": 739.9,
+    "anuncios": 2094,
+    "segundos": 1143.12,
     "peticiones": 1,
-    "bytes": 172333362,
+    "bytes": 182750922,
     "detenida": true
    }
   }
@@ -62,26 +62,26 @@
  "metricas": {
   "boe": {
    "estado": "ok",
-   "segundos": 1.15,
-   "peticiones": 2,
-   "bytes": 746694,
-   "anuncios": 35,
+   "segundos": 1.96,
+   "peticiones": 4,
+   "bytes": 1081846,
+   "anuncios": 33,
    "detenida": true
   },
   "ted": {
    "estado": "ok",
-   "segundos": 6.72,
+   "segundos": 3.07,
    "peticiones": 6,
-   "bytes": 754364,
-   "anuncios": 76,
+   "bytes": 655332,
+   "anuncios": 67,
    "detenida": true
   },
   "bdns": {
    "estado": "ok",
-   "segundos": 24.48,
-   "peticiones": 13,
-   "bytes": 221550,
-   "anuncios": 10,
+   "segundos": 15.39,
+   "peticiones": 35,
+   "bytes": 312132,
+   "anuncios": 32,
    "detenida": true
   },
   "buzon": {
@@ -94,155 +94,144 @@
   },
   "placsp": {
    "estado": "ok",
-   "segundos": 739.9,
+   "segundos": 1143.12,
    "peticiones": 1,
-   "bytes": 172333362,
-   "anuncios": 1913,
+   "bytes": 182750922,
+   "anuncios": 2094,
    "detenida": true
   }
  },
  "ventana": {
-  "desde": "2026-11-26",
-  "hasta": "2026-11-27"
+  "desde": "2026-11-27",
+  "hasta": "2026-11-30"
  },
  "ventanas_por_fuente": {
   "boe": {
-   "desde": "2026-11-26",
-   "hasta": "2026-11-27"
+   "desde": "2026-11-27",
+   "hasta": "2026-11-30"
   },
   "ted": {
-   "desde": "2026-11-26",
-   "hasta": "2026-11-27"
+   "desde": "2026-11-27",
+   "hasta": "2026-11-30"
   },
   "bdns": {
-   "desde": "2026-11-26",
-   "hasta": "2026-11-27"
+   "desde": "2026-11-27",
+   "hasta": "2026-11-30"
   },
   "placsp": {
-   "desde": "2026-11-26",
-   "hasta": "2026-11-27"
+   "desde": "2026-11-27",
+   "hasta": "2026-11-30"
   }
  },
  "pendientes": [],
  "totales": {
-  "brutos": 2034,
+  "brutos": 2226,
   "duplicados": 0,
-  "candidatos": 6,
+  "candidatos": 10,
   "ayudas": 0,
   "oportunidades_abiertas": 0,
-  "nuevos": 4,
-  "ya_enviados": 2,
-  "pendientes_entrega": 25,
-  "descartados": 2028,
+  "nuevos": 3,
+  "ya_enviados": 7,
+  "pendientes_entrega": 28,
+  "descartados": 2216,
   "avisos_buzon": 0
  },
  "buzon_configurado": false,
  "incidencias": [
   {
    "fuente": "entrega",
-   "error": "19 oportunidades pendientes de acuse desde hace 3 días o más (la más antigua, del 2026-11-18)"
+   "error": "25 oportunidades pendientes de acuse desde hace 3 días o más (la más antigua, del 2026-11-18)"
   }
  ],
  "avisos": [],
  "candidatos": [
   {
-   "id": "placsp:26/26",
-   "fuente": "PLACSP",
-   "fecha_publicacion": "2026-11-26",
-   "organismo": "Consorcio para la Construcción, Equipamiento y Explotación del Laboratorio de Luz Sincrotrón",
-   "titulo": "Suministro de un (1) sistema de espectrómetro de masas de cuadrupolo de alto rendimiento (QMS) para el Laboratorio de Catálisis del Laboratorio de Luz Sincrotrón ALBA del CELLS.",
-   "objeto": "Suministro de un (1) sistema de espectrómetro de masas de cuadrupolo de alto rendimiento (QMS) para el Laboratorio de Catálisis del Laboratorio de Luz Sincrotrón ALBA del CELLS.",
-   "expediente": "26/26",
-   "importe": "87120 €",
-   "fecha_limite": "2027-01-25",
-   "cpv": [
-    "38433000"
-   ],
-   "enlaces": [
-    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=twlWOcN2ls%2FECtSnloz%2BZQ%3D%3D"
-   ],
-   "puntuacion": 6,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: sincrotron",
-    "CPV 38433000 con diseño a medida",
-    "organismo prioritario: sincrotron"
-   ],
-   "situacion": "desconocida",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo 2027-01-25 sin verificar en PLACSP"
-  },
-  {
-   "id": "placsp:ASU/2026/153",
-   "fuente": "PLACSP",
-   "fecha_publicacion": "2026-11-26",
-   "organismo": "Subdirección General de Programación y Gestión Económica del Servicio Público de Justicia",
-   "titulo": "Suministro de gases puros a presión, mezcla de gases y líquidos criogénicos necesarios para el análisis instrumental de diferentes muestras para el Departamento de Sevilla del INTCF.",
-   "objeto": "Suministro de gases puros a presión, mezcla de gases y líquidos criogénicos necesarios para el análisis instrumental de diferentes muestras para el Departamento de Sevilla del INTCF.",
-   "expediente": "ASU/2026/153",
-   "importe": "50984.88 €",
-   "fecha_limite": "2026-12-15",
-   "cpv": [
-    "24111000"
-   ],
-   "enlaces": [
-    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6Zs4r%2B6lKqFWhbmkna2nXQ%3D%3D"
-   ],
-   "puntuacion": 3,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: criogenico"
-   ],
-   "situacion": "desconocida",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo 2026-12-15 sin verificar en PLACSP"
-  },
-  {
-   "id": "placsp:2026/EA22/00001683E",
-   "fuente": "PLACSP",
-   "fecha_publicacion": "2026-11-26",
-   "organismo": "Jefatura de la Sección Económico Administrativa 22 - Base Aérea de Torrejón (Agrupación de Base)",
-   "titulo": "(NSP) Software de entorno sintético 3D para la simulación de sensores electroópticos - CLAEX",
-   "objeto": "(NSP) Software de entorno sintético 3D para la simulación de sensores electroópticos - CLAEX",
-   "expediente": "2026/EA22/00001683E",
-   "importe": "463700 €",
-   "fecha_limite": "2026-12-15",
-   "cpv": [
-    "48518000"
-   ],
-   "enlaces": [
-    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bn8s2XxoCHJ6nTs9LZ9RhQ%3D%3D"
-   ],
-   "puntuacion": 3,
-   "rama": "general",
-   "motivos": [
-    "objeto: simulacion"
-   ],
-   "situacion": "desconocida",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo 2026-12-15 sin verificar en PLACSP"
-  },
-  {
-   "id": "ted:825463-2026",
+   "id": "ted:829818-2026",
    "fuente": "TED",
-   "fecha_publicacion": "2026-11-27",
-   "organismo": "Fraunhofer-Gesellschaft - Einkauf B12",
-   "titulo": "Alemania – Tarjetas aceleradoras de gráficos – Lieferung, Montage und Inbetriebnahme von 2 GPU-basierten KI-Hochleistungssystemen - PR1272001 - 3150 - I",
-   "objeto": "Alemania – Tarjetas aceleradoras de gráficos – Lieferung, Montage und Inbetriebnahme von 2 GPU-basierten KI-Hochleistungssystemen - PR1272001 - 3150 - I",
-   "expediente": "825463-2026",
-   "importe": "",
+   "fecha_publicacion": "2026-11-30",
+   "organismo": "Dirección Ejecutiva del Consorcio ESS Bilbao",
+   "titulo": "España – Aceleradores de partículas – Suministro al Consorcio ESS Bilbao de cuadrupolos y repuestos para la Hi-CANS Platform",
+   "objeto": "España – Aceleradores de partículas – Suministro al Consorcio ESS Bilbao de cuadrupolos y repuestos para la Hi-CANS Platform",
+   "expediente": "829818-2026",
+   "importe": "395000",
    "fecha_limite": "",
    "cpv": [
-    "30237134",
-    "30237134"
+    "31643000",
+    "14622000",
+    "31643000",
+    "14622000"
    ],
    "enlaces": [
-    "https://ted.europa.eu/es/notice/-/detail/825463-2026"
+    "https://ted.europa.eu/es/notice/-/detail/829818-2026"
+   ],
+   "puntuacion": 5,
+   "rama": "especializada",
+   "motivos": [
+    "entorno extremo: acelerador",
+    "organismo prioritario: ess bilbao"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable"
+  },
+  {
+   "id": "placsp:2026/SP03038000/00003276E",
+   "fuente": "PLACSP",
+   "fecha_publicacion": "2026-11-29",
+   "organismo": "Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias",
+   "titulo": "Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME",
+   "objeto": "Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME",
+   "expediente": "2026/SP03038000/00003276E",
+   "importe": "0 €",
+   "fecha_limite": "2026-12-28",
+   "cpv": [
+    "34150000",
+    "38970000",
+    "72212517",
+    "72212700",
+    "72212514",
+    "34740000",
+    "72212500",
+    "72212520",
+    "72212510",
+    "34741400",
+    "34741500"
+   ],
+   "enlaces": [
+    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nvy5Rq5xChq8ebB%2FXTwy0A%3D%3D"
+   ],
+   "puntuacion": 4,
+   "rama": "general",
+   "motivos": [
+    "objeto: simulacion",
+    "CPV 38970000 con diseño a medida"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "plazo 2026-12-28 sin verificar en PLACSP"
+  },
+  {
+   "id": "ted:828980-2026",
+   "fuente": "TED",
+   "fecha_publicacion": "2026-11-30",
+   "organismo": "Paul Scherrer Institut (PSI)",
+   "titulo": "Suiza – Aceleradores de partículas – DIPOLE vacuum chambers for HIMB Beamline",
+   "objeto": "Suiza – Aceleradores de partículas – DIPOLE vacuum chambers for HIMB Beamline",
+   "expediente": "828980-2026",
+   "importe": "1817377.2",
+   "fecha_limite": "",
+   "cpv": [
+    "31643000",
+    "31643000",
+    "44615100"
+   ],
+   "enlaces": [
+    "https://ted.europa.eu/es/notice/-/detail/828980-2026"
    ],
    "puntuacion": 3,
    "rama": "especializada",
    "motivos": [
-    "entorno extremo: acelerador"
+    "entorno extremo: acelerador, beamline, vacuum"
    ],
    "situacion": "desconocida",
    "oportunidad_abierta": false,
@@ -277,8 +266,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo vencido el 2025-01-21",
    "primera_deteccion": "2026-11-18",
-   "dias_pendiente": 9,
-   "veces_ofrecida": 8,
+   "dias_pendiente": 12,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -306,8 +295,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-18",
-   "dias_pendiente": 9,
-   "veces_ofrecida": 8,
+   "dias_pendiente": 12,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -336,8 +325,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo vencido el 2026-10-21",
    "primera_deteccion": "2026-11-18",
-   "dias_pendiente": 9,
-   "veces_ofrecida": 8,
+   "dias_pendiente": 12,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -365,8 +354,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
-   "dias_pendiente": 8,
-   "veces_ofrecida": 7,
+   "dias_pendiente": 11,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -396,8 +385,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
-   "dias_pendiente": 8,
-   "veces_ofrecida": 7,
+   "dias_pendiente": 11,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -428,8 +417,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
-   "dias_pendiente": 8,
-   "veces_ofrecida": 7,
+   "dias_pendiente": 11,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -458,8 +447,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-11 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
-   "dias_pendiente": 7,
-   "veces_ofrecida": 6,
+   "dias_pendiente": 10,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -487,8 +476,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
-   "dias_pendiente": 7,
-   "veces_ofrecida": 6,
+   "dias_pendiente": 10,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -519,8 +508,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-04 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
-   "dias_pendiente": 7,
-   "veces_ofrecida": 6,
+   "dias_pendiente": 10,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -548,8 +537,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo vencido el 2026-11-05",
    "primera_deteccion": "2026-11-20",
-   "dias_pendiente": 7,
-   "veces_ofrecida": 6,
+   "dias_pendiente": 10,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -578,8 +567,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-07 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
-   "dias_pendiente": 7,
-   "veces_ofrecida": 6,
+   "dias_pendiente": 10,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -615,8 +604,8 @@
    "oportunidad_abierta": true,
    "motivo_situacion": "en plazo hasta el 2027-01-13",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -644,8 +633,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-04 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -676,8 +665,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-20 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -706,8 +695,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -737,8 +726,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -780,8 +769,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
-   "dias_pendiente": 4,
-   "veces_ofrecida": 5,
+   "dias_pendiente": 7,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -815,8 +804,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
-   "dias_pendiente": 3,
-   "veces_ofrecida": 4,
+   "dias_pendiente": 6,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false
   },
   {
@@ -848,8 +837,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
-   "dias_pendiente": 3,
-   "veces_ofrecida": 4,
+   "dias_pendiente": 6,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false
   },
   {
@@ -878,8 +867,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
-   "dias_pendiente": 1,
-   "veces_ofrecida": 2,
+   "dias_pendiente": 4,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -925,8 +914,8 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
-   "dias_pendiente": 1,
-   "veces_ofrecida": 2,
+   "dias_pendiente": 4,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -954,9 +943,9 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-15 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
-   "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "dias_pendiente": 3,
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "placsp:26/26",
@@ -985,9 +974,9 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2027-01-25 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
-   "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "dias_pendiente": 3,
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "placsp:ASU/2026/153",
@@ -1014,9 +1003,9 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "plazo 2026-12-15 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
-   "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "dias_pendiente": 3,
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "ted:825463-2026",
@@ -1044,12 +1033,136 @@
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-27",
+   "dias_pendiente": 3,
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
+  },
+  {
+   "id": "placsp:2026/SP03038000/00003276E",
+   "fuente": "PLACSP",
+   "fecha_publicacion": "2026-11-29",
+   "organismo": "Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias",
+   "titulo": "Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME",
+   "objeto": "Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME",
+   "expediente": "2026/SP03038000/00003276E",
+   "importe": "0 €",
+   "fecha_limite": "2026-12-28",
+   "cpv": [
+    "34150000",
+    "38970000",
+    "72212517",
+    "72212700",
+    "72212514",
+    "34740000",
+    "72212500",
+    "72212520",
+    "72212510",
+    "34741400",
+    "34741500"
+   ],
+   "enlaces": [
+    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nvy5Rq5xChq8ebB%2FXTwy0A%3D%3D"
+   ],
+   "puntuacion": 4,
+   "rama": "general",
+   "motivos": [
+    "objeto: simulacion",
+    "CPV 38970000 con diseño a medida"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "plazo 2026-12-28 sin verificar en PLACSP",
+   "primera_deteccion": "2026-11-30",
+   "dias_pendiente": 0,
+   "veces_ofrecida": 1,
+   "nuevo_hoy": true
+  },
+  {
+   "id": "ted:828980-2026",
+   "fuente": "TED",
+   "fecha_publicacion": "2026-11-30",
+   "organismo": "Paul Scherrer Institut (PSI)",
+   "titulo": "Suiza – Aceleradores de partículas – DIPOLE vacuum chambers for HIMB Beamline",
+   "objeto": "Suiza – Aceleradores de partículas – DIPOLE vacuum chambers for HIMB Beamline",
+   "expediente": "828980-2026",
+   "importe": "1817377.2",
+   "fecha_limite": "",
+   "cpv": [
+    "31643000",
+    "31643000",
+    "44615100"
+   ],
+   "enlaces": [
+    "https://ted.europa.eu/es/notice/-/detail/828980-2026"
+   ],
+   "puntuacion": 3,
+   "rama": "especializada",
+   "motivos": [
+    "entorno extremo: acelerador, beamline, vacuum"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "primera_deteccion": "2026-11-30",
+   "dias_pendiente": 0,
+   "veces_ofrecida": 1,
+   "nuevo_hoy": true
+  },
+  {
+   "id": "ted:829818-2026",
+   "fuente": "TED",
+   "fecha_publicacion": "2026-11-30",
+   "organismo": "Dirección Ejecutiva del Consorcio ESS Bilbao",
+   "titulo": "España – Aceleradores de partículas – Suministro al Consorcio ESS Bilbao de cuadrupolos y repuestos para la Hi-CANS Platform",
+   "objeto": "España – Aceleradores de partículas – Suministro al Consorcio ESS Bilbao de cuadrupolos y repuestos para la Hi-CANS Platform",
+   "expediente": "829818-2026",
+   "importe": "395000",
+   "fecha_limite": "",
+   "cpv": [
+    "31643000",
+    "14622000",
+    "31643000",
+    "14622000"
+   ],
+   "enlaces": [
+    "https://ted.europa.eu/es/notice/-/detail/829818-2026"
+   ],
+   "puntuacion": 5,
+   "rama": "especializada",
+   "motivos": [
+    "entorno extremo: acelerador",
+    "organismo prioritario: ess bilbao"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "primera_deteccion": "2026-11-30",
    "dias_pendiente": 0,
    "veces_ofrecida": 1,
    "nuevo_hoy": true
   }
  ],
  "descartados": [
+  {
+   "id": "ted:829428-2026",
+   "titulo": "España – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – TECHNICAL SUPPORT FOR THE DEVELOPMENT AND UPDATE OF EUROMOD – 26 LOTS",
+   "fuente": "TED",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73000000"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830231-2026",
+   "titulo": "España – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – Diseño, desarrollo y puesta en marcha de una solución innovadora orientada a mejorar la percepción de seguridad en el esp",
+   "fuente": "TED",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73100000"
+   ],
+   "situacion": "desconocida"
+  },
   {
    "id": "ted:826945-2026",
    "titulo": "España – Servicios integrados de ingeniería – Consultoría e ingeniería para la gestión integral de las estructuras de las carreteras forales del Territorio Histórico de Bizkaia.",
@@ -1061,44 +1174,84 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:822185-2026",
-   "titulo": "España – Servicios de ingeniería – Servicio asistencia técnica para la elaboración de PPCL del Camp de Tarragona, Terres de l’Ebre i Baix Penedès, 2 lotes",
-   "fuente": "TED",
+   "id": "placsp:2198353T",
+   "titulo": "Acuerdo marco para la asistencia técnica en materia de arquitectura, ingeniería y urbanismo del Ayuntamiento de Xirivella",
+   "fuente": "PLACSP",
    "puntuacion": 2,
    "motivos": [
     "CPV núcleo 71300000"
    ],
-   "situacion": "desconocida"
+   "situacion": "plazo_cerrado"
   },
   {
-   "id": "ted:824002-2026",
-   "titulo": "España – Servicios de ingeniería – Contrato de servicios para la redacción del proyecto de \"renovación y mejora de los órganos de desagüe de la presa de Puente Nuevo, término municipal de Villaviciosa",
-   "fuente": "TED",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:821361-2026",
-   "titulo": "España – Servicios de ingeniería – Servicios de consultoría y asistencia técnica para el seguimiento y control de las obras del proyecto constructivo de instalaciones de seguridad y comunicaciones par",
-   "fuente": "TED",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822666-2026",
-   "titulo": "España – Servicios integrados de ingeniería – Consultoría e ingeniería para la gestión integral de las estructuras de las carreteras forales del Territorio Histórico de Bizkaia.",
-   "fuente": "TED",
+   "id": "placsp:11322/2026",
+   "titulo": "Contrato de servicios para redacción proyecto construcción pabellón deportivo y entorno del polideportivo municipal - FONDOS FEDER",
+   "fuente": "PLACSP",
    "puntuacion": 2,
    "motivos": [
     "CPV núcleo 71340000"
    ],
    "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:XP0348/2024",
+   "titulo": "Redacción del proyecto y la dirección facultativa. Ver apartado B.1) del cuadro de características del PCAP",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71300000"
+   ],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:2026100_ASEs",
+   "titulo": "Servicio de asistencia técnica para la redacción de proyectos y dirección facultativa de las obras de climatización y energía fotovoltaica en los colegios públicos Agustín de Argüelles, Chaves Nogales",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71300000"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026-01287",
+   "titulo": "Servicios de consultoría en actividades relacionadas con el mercado audiovisual a la Dirección General de Ordenación de los Servicios de Digitalización y de Comunicación Audiovisual (DGOSDCA)",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73000000"
+   ],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:2026-01382",
+   "titulo": "Contratación de servicios para el apoyo a la redacción del proyecto de acondicionamiento de la red de fontanería y saneamiento de la sede central del Ministerio de Transportes y Movilidad Sostenible",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71300000"
+   ],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:AH_26011",
+   "titulo": "Redacción del proyecto constructivo de un nuevo depósito en avenida junto al existente para garantizar el suministro a la red de abastecimiento de Torrent",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71300000"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026-01306",
+   "titulo": "Servicios de apoyo técnico a la gestión de la comunicación en el ámbito del CESEDEN",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73000000"
+   ],
+   "situacion": "plazo_cerrado"
   },
   {
    "id": "placsp:802/2026",
@@ -1111,8 +1264,8 @@
    "situacion": "desconocida"
   },
   {
-   "id": "placsp:2026/768",
-   "titulo": "Contrato de servicios de secuenciación de epigenoma de célula única (scatac-seq) en linfocitos b circulantes mediante plataforma bd rhapsody o equivalente para el proyecto pi24/00382. Expediente IDIVA",
+   "id": "placsp:202782000045",
+   "titulo": "Contratación de Servicios de ensayos analíticos en muestras de productos de origen animal y no animal de mercancías procedentes de países terceros",
    "fuente": "PLACSP",
    "puntuacion": 2,
    "motivos": [
@@ -1121,74 +1274,14 @@
    "situacion": "plazo_cerrado"
   },
   {
-   "id": "placsp:202600000252",
-   "titulo": "Suministro e instalación de hardware/software para la actualización y ampliación del actual sistema de gestión y control centralizado de las instalaciones de climatización e iluminación de los edifici",
+   "id": "placsp:7450/2026",
+   "titulo": "Servicios de Redacción de Plan Especial de Ordenación Urbana La Calavera San Javier",
    "fuente": "PLACSP",
    "puntuacion": 2,
    "motivos": [
     "CPV núcleo 71300000"
    ],
    "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:3.26/27507.0256",
-   "titulo": "Acuerdo Marco de asistencias técnicas para el control de calidad, cuantitativo, cualitativo, geométrico y pruebas de seguridad durante la ejecución de las obras de supresión de pasos a nivel.",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:3.26/27507.0148",
-   "titulo": "Servicios de consultoría y asistencia técnica para el seguimiento y control de las obras del proyecto constructivo de instalaciones de seguridad y comunicaciones para la adaptación al tercer carril y ",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:INV25-0092",
-   "titulo": "Contratación de servicios de A.T. para elaboración de un Plan Maestro y propuesta de Ordenación Urbanística (con Proyectos Básicos) para la transformación de los Muelles Comerciales y el frente portua",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:3.26/24108.0196",
-   "titulo": "Dirección facultativa y asistencia técnica para el control de las obras de ejecución del proyecto simplificado de reacondicionamiento del edificio de correos de la estación de Pamplona",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:9365/2026",
-   "titulo": "Servicio para redacción del proyecto, dirección facultativa y coordinación de seguridad y salud de las obras de Mejora y acondicionamiento de acerasen Cueva del Polvo y Alcala basado en el Sistema Din",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:CO(DT)-7353",
-   "titulo": "Contrato de servicios para la redacción del proyecto de \"renovación y mejora de los órganos de desagüe de la presa de Puente Nuevo, término municipal de Villaviciosa de Córdoba (Córdoba)\".",
-   "fuente": "PLACSP",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71300000"
-   ],
-   "situacion": "desconocida"
   },
   {
    "id": "placsp:79-26",
@@ -1201,84 +1294,55 @@
    "situacion": "plazo_cerrado"
   },
   {
-   "id": "boe:BOE-B-2026-38990",
-   "titulo": "Anuncio de licitación de: Comisionado para el Mercado de Tabacos. Objeto: Servicio de gestión y ordenación documental. Expediente: 202600000099.",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
+   "id": "placsp:CMAYOR/2026/20Y03/0009",
+   "titulo": "Servicio de realización de un estudio territorial para seleccionar ubicaciones óptimas y dimensionar el desarrollo de parques tecnológicos",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73000000"
+   ],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:2026/AR40U/00002653E",
+   "titulo": "Contrato de servicios de consultoría para la redacción del Anteproyecto alternativa seleccionada para la ampliación de la Estación Naval de ALGAMECA",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71300000"
+   ],
    "situacion": "desconocida"
   },
   {
-   "id": "boe:BOE-B-2026-38991",
-   "titulo": "Anuncio de licitación de: Subdirección General de Planificación y Gestión Económica. Objeto: Acuerdo Marco para el suministro de GLP (propano) a los establecimientos penitenciarios de la Comunidad Aut",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
+   "id": "placsp:2026/0000029",
+   "titulo": "Servicios para la gestión del HUB de innovación digital del Ministerio de Agricultura, Pesca y Alimentación-LA VEGA INNOVA",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73000000"
+   ],
    "situacion": "desconocida"
   },
   {
-   "id": "boe:BOE-B-2026-39000",
-   "titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Suministro de material de ferretería para el laboratorio central de Adif. Expediente: 2.26/28510.0114.",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
+   "id": "placsp:TEC0007229",
+   "titulo": "Contratación del servicio de mejora del conocimiento de las poblaciones de cetáceos mediante campañas de foto-identificación financiado con el Fondo Europeo de Desarrollo Regional (FEDER).",
+   "fuente": "PLACSP",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 73112000"
+   ],
+   "situacion": "plazo_cerrado"
   },
   {
-   "id": "boe:BOE-B-2026-39006",
-   "titulo": "Anuncio de licitación de: Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla. Objeto: Suministro de energía eléctrica período 2027-2028, en las instalaciones de la Mancomunidad de los Can",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39011",
-   "titulo": "Anuncio de licitación de: Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla. Objeto: Servicio de inspección y explotación de las instalaciones de distribución de diversos ramales del Áre",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39013",
-   "titulo": "Anuncio de licitación de: Presidencia de la Confederación Hidrográfica del Ebro. Objeto: Ejecución de inclinómetros en la ladera izquierda del vaso del Embalse de Pajares (RJ/Lumbreras). Expediente: 0",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39014",
-   "titulo": "Anuncio de licitación de: Presidencia de la Confederación Hidrográfica del Ebro. Objeto: Soporte técnico en procedimientos de inscripción, autorización y concesión de aprovechamientos de aguas subterr",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39018",
-   "titulo": "Anuncio de licitación de: Dirección General del Instituto de Cinematografía y de las Artes Audiovisuales. Objeto: Concesión de servicios para la explotación del servicio de tienda-librería del Cine Do",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39021",
-   "titulo": "Anuncio de licitación de: Instituto Nacional de Estadística INE. Objeto: Trabajos de recogida de datos de la Encuesta sobre equipamiento y uso de Tecnologías de Información y Comunicación en los Hogar",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-39034",
-   "titulo": "Anuncio de licitación de: Comisión Nacional del Mercado de Valores. Objeto: servicio de registro, digitalización, grabación de datos y tratamiento de la documentación física y electrónica de la Comisi",
-   "fuente": "BOE",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
+   "id": "bdns:945598",
+   "titulo": "Resolución de 26/11/2026 del SEPE en Melilla, por la que se aprueba la concesión, en régimen de concesión directa, por trámite anticipado, de subvenciones públicas dentro del programa de fomento del e",
+   "fuente": "BDNS",
+   "puntuacion": 1,
+   "motivos": [
+    "territorio correcto, pero el objeto no dice nada",
+    "admite empresas"
+   ],
+   "situacion": "abierta"
   },
   {
    "id": "boe:BOE-B-2026-39100",
@@ -1396,6 +1460,126 @@
    "situacion": "desconocida"
   },
   {
+   "id": "boe:BOE-B-2026-39543",
+   "titulo": "Anuncio de licitación de: Inspección General de Sanidad de la Defensa. Objeto: TA 2027 Adquisición de equipamiento y maquinaria de hostelería para la cocina y el autoservicio de público en el HCD Góme",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39553",
+   "titulo": "Anuncio de licitación de: Subdirección General de Planificacion y Gestion de Infraestructuras y Medios para la Seguridad. Objeto: Adquisición de elementos de ayuda a la puntería para fusil, para su mo",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39557",
+   "titulo": "Anuncio de licitación de: 15ª Zona Guardia Civil Galicia. Objeto: Servicio integral de ambulancias en ejercicios de tiro a realizar por unidades de la 15 Zona. Expediente: P9995/11/A/26/2.",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39559",
+   "titulo": "Anuncio de licitación de: Dirección General del Sector Ferroviario. Objeto: Contrato de servicios para la redacción del «Estudio informativo para la extensión de la red de cercanías de Madrid a Mejora",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39564",
+   "titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios para la redacción del proyecto de construcción de actuaciones para la implantación de servicios de autopista ferroviaria en los tramos M",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39565",
+   "titulo": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: OC-B-26003; 51.848/26 Sustitución de los sistemas de contención existentes para adaptarlos a la O.C. 35/2014 sobre criterios de aplic",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "boe:BOE-B-2026-39577",
+   "titulo": "Anuncio de licitación de: Dirección General del Agua. Objeto: Regularización de las condiciones estructurales y refuerzo de los sistemas de control y seguimiento en la Presa de la Tajera (Guadalajara)",
+   "fuente": "BOE",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:831227-2026",
+   "titulo": "España – Servicios de consultoría en ingeniería ambiental – Contratación de los servicios de asistencia técnica en la Agencia de Residuos de Cataluña para llevar a cabo las actuaciones necesarias para",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:828907-2026",
+   "titulo": "España – Sistemas de transporte por cable con cabinas – Redacción proyecto de ejecución visado y ejecución de obras para la renovación del Teleférico de Madrid y sus bases de Pintor Rosales y Casa de ",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830239-2026",
+   "titulo": "España – Servicios de salud y seguridad – Prestación del servicio de especialidades técnicas en Prevención de Riesgos Laborales, años 2027-2028 (prorrogables 2029-2030) del Ayuntamiento de Torrelavega",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830527-2026",
+   "titulo": "España – Servicios de salud y seguridad – Servicio de Prevención Ajeno para la Autoridad Portuaria de Las Palmas.",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:831250-2026",
+   "titulo": "España – Servicios de electricidad – M-GRD-ES-SE CAROLINA Y SE ALCAUDETE_2 AÑOS_CELDAS ZX 1.2",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:828959-2026",
+   "titulo": "España – Servicios de consultoría en control del ruido – Asistencia técnica para elaboración de recomendaciones técnicas para aplicación de instrumentos de la regulación del ruido en zonas urbanas con",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830093-2026",
+   "titulo": "España – Servicios de asistencia técnica – Asistencia técnica para la gestión de la Red Territorial para la Igualdad de Mujeres y Hombres de Bizkaia y del sistema de apoyo a los municipios pequeños.",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:827840-2026",
+   "titulo": "España – Servicios de consultoría en ingeniería ambiental – Contratación de los servicios de asistencia técnica para desarrollar la planificación e impulso de actuaciones del Plan Territorial Sectoria",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
    "id": "ted:827583-2026",
    "titulo": "España – Edificios prefabricados modulares – Instalación, Obras y Servicios de Asistencia Técnica, Dirección facultativa y Coordinación de seguridad y salud para la mejorea de Accesibilidad en las pla",
    "fuente": "TED",
@@ -1420,22 +1604,6 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:827840-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería ambiental – Contratación de los servicios de asistencia técnica para desarrollar la planificación e impulso de actuaciones del Plan Territorial Sectoria",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824900-2026",
-   "titulo": "España – Servicios técnicos – Consultoría y asistencia para el control de las obras del proyecto de construcción de plataforma de la Línea de Alta Velocidad Palencia- Aguilar de Campoo. Tramo: Calahor",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
    "id": "ted:827359-2026",
    "titulo": "España – Servicios de telecomunicaciones – Acuerdo Marco para la contratación de servicios e infraestructuras de telecomunicaciones de la infraestructura integral de información para la defensa (I3D)",
    "fuente": "TED",
@@ -1452,8 +1620,8 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:824953-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería civil – Contratacion de servicios para revisión, actualización y trabajos para la implantación de los planes de emergencia de las presas de titularidad ",
+   "id": "ted:824900-2026",
+   "titulo": "España – Servicios técnicos – Consultoría y asistencia para el control de las obras del proyecto de construcción de plataforma de la Línea de Alta Velocidad Palencia- Aguilar de Campoo. Tramo: Calahor",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -1476,23 +1644,7 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:820744-2026",
-   "titulo": "España – Servicios de arquitectura, construcción, ingeniería e inspección – ASISTENCIA TÉCNICA A LA DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD PARA LA AGRUPACIÓN DE VERTIDOS Y DEPURACIÓN EN",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:823083-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería y construcción – Asistencia técnica para la redacción y actualización de proyectos y apoyo técnico al área de Proyectos y Obras I",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:823908-2026",
+   "id": "ted:824953-2026",
    "titulo": "España – Servicios de consultoría en ingeniería civil – Contratacion de servicios para revisión, actualización y trabajos para la implantación de los planes de emergencia de las presas de titularidad ",
    "fuente": "TED",
    "puntuacion": 0,
@@ -1500,98 +1652,16 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:821841-2026",
-   "titulo": "España – Servicios de asistencia en ingeniería civil – CONTRATO DE SERVICIOS DE COORDINACIÓN DE SEGURIDAD Y SALUD Y ASISTENCIA TÉCNICA PARA EL CONTROL DE LAS OBRAS DE CONSTRUCCIÓN DE LA S.G. DE PLANIF",
+   "id": "ted:829380-2026",
+   "titulo": "Francia – Investigación, ensayos y simuladores científico-técnicos – Acquisition, livraison, installation et mise en service d’un réfrigérateur à dilution sans hélium liquide pour l’équipe QUANTIC du ",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "desconocida"
   },
   {
-   "id": "ted:821913-2026",
-   "titulo": "España – Servicios de consultoría en protección y control de riesgos – Redacción y actualización de los planes de autoprotección, y realización de simulacros controlados en residencias de mayores, cen",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820782-2026",
-   "titulo": "España – Servicios de asistencia técnica – Servicio De Redacción De Proyectos De Instalaciones Y Sistemas Eléctricos En Los Aeropuertos: Madrid Barajas, Barcelona El Prat Y Palma De Mallorca",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820523-2026",
-   "titulo": "España – Servicios de diseño de ingeniería de instalaciones – Proyectos, DF I Legalit. Instalaciones Plan Clima",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820666-2026",
-   "titulo": "España – Servicios de ingeniería ferroviaria – Servicios para la realización de la evaluación ambiental y la redacción del proyecto de construcción del nuevo puente de la L300 sobre el río Jarama (P.K",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822931-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería civil – Asistencia técnica a la oficina de supervisión de proyectos de la Confederación Hidrográfica del Duero (2027-2029)",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822133-2026",
-   "titulo": "España – Servicios de asistencia en ingeniería civil – Servicios de Asistencia Técnica a la Dirección de Obra en la Supervisión y Control de la Ejecución, en la Coordinación de Seguridad y Salud y en ",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824368-2026",
-   "titulo": "España – Servicios de asistencia técnica – Redacción del proyecto y asistencia a la dirección de obra para un nuevo tacón roro en la 2ª alineación muelle Poniente Sur",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822648-2026",
-   "titulo": "España – Servicios técnicos – DIRECCION FACULTATIVA DEL PROYECTO DE DOTACIÓN, MODIFICACIÓN Y ADECUACIÓN DE LAS INTALACIONES DE SEÑALIZACIÓN, TELECOMUNICACIONES FIJAS Y MOVILES PARA LA EJECUCIÓN DEL PR",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820546-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería civil – Servicio revision, analisis general de seguridad de las balsas C-D Acequia Mayor de Molina,Deposito Turia Sagunto,Balsa y azud Belcaire,Presa Ta",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [
-    "organismo prioritario (iter) ignorado: el objeto no aporta ninguna señal"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824072-2026",
-   "titulo": "España – Servicios de consultoría en materia de carreteras – CV-SP-25-236. Contrato de servicio para la redacción del IV Plan Regional de carreteras de Castilla-La Mancha",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824245-2026",
-   "titulo": "España – Servicios de consultoría en salud y seguridad – Asistencia Técnica de Coordinación en Materia de Seguridad y Salud para los distintos contratos de servicios y otras actividades, en vía públic",
+   "id": "ted:831343-2026",
+   "titulo": "Alemania – Instrumentos de medida o control de características físicas – Small-Area High-Z Burst Detector for 24–30 keV operated at European XFEL",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -1614,29 +1684,101 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:823974-2026",
-   "titulo": "Chequia – Cobre – CuCr1Zr Plates",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822473-2026",
-   "titulo": "Países Bajos – Equipo de laboratorio, óptico y de precisión (excepto gafas) – Wide-angle X-ray scattering instrument",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824286-2026",
-   "titulo": "España – Partes de equipos refrigeradores y congeladores, y de bombas de calor – Manufacturing, Assembly of Leak Detection Systems",
+   "id": "ted:830179-2026",
+   "titulo": "Italia – Cuadros de distribución eléctrica – Fornitura di n. 235 (duecentotrentacinque) armadi standard 19' per le apparecchiature di interfacciamento e controllo dei componenti di Elettra 2.0",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [
-    "organismo prioritario (fusion for energy) ignorado: el objeto no aporta ninguna señal"
+    "organismo prioritario (sincrotron) ignorado: el objeto no aporta ninguna señal"
    ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:829192-2026",
+   "titulo": "Alemania – Reactivos de laboratorio – Beschaffung von Inf MethylationEPIC V2.0 Kits",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830863-2026",
+   "titulo": "Alemania – Aparatos para radiología – Röntgenanlage",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:829862-2026",
+   "titulo": "Alemania – Láseres – Lightwave Component Analyzer_HHI-13 - PR1315474-3220-P",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830793-2026",
+   "titulo": "Suiza – Acero – IMPACT / HIMB – Lieferung von Stahlplatten und bearbeiteten Stahlkomponenten",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:829646-2026",
+   "titulo": "Alemania – Servicios de arquitectura, construcción, ingeniería e inspección – CERI2 - Objektplanung Gebäude und Innenraum",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:829059-2026",
+   "titulo": "Alemania – Obras de saneamiento – 70-00002-2240-550 Kanal- und Tiefbau - PR1289932-2240-B",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830563-2026",
+   "titulo": "Alemania – Servicios de eventos – AHEAD Locations für Veranstaltungen 2027 - PR1275821-9751-I",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:828924-2026",
+   "titulo": "Francia – Filtros ópticos – Fourniture, livraison, mise en service et formation d’un appareil de pinces optiques pour la mesure et la visualisation des interactions à l'échelle de la molécule unique p",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:828219-2026",
+   "titulo": "Alemania – Infraestructura de red – Erneuerung Netzwerkinfrastruktur",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:828409-2026",
+   "titulo": "Alemania – Trabajos de instalación de cableado y accesorios eléctricos – Starkstromanlagen 70-00471-3770-451a - PR1272856 -3770-B",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:830950-2026",
+   "titulo": "Alemania – Instalación de equipo de telecomunicaciones – Fernmelde- und Informationstechnik 70-00471-3770-452 - PR1277076 -3770-B",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
    "situacion": "desconocida"
   },
   {
@@ -1645,7 +1787,7 @@
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
-   "situacion": "desconocida"
+   "situacion": "plazo_cerrado"
   },
   {
    "id": "ted:824794-2026",
@@ -1688,6 +1830,14 @@
    "situacion": "desconocida"
   },
   {
+   "id": "ted:827476-2026",
+   "titulo": "Francia – Servicios relacionados con la flora y fauna marina – Marché public portant sur le déploiement d’une flottille de cinq planeurs équipés de capteurs dans le cadre d’une expédition océanographi",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
    "id": "ted:826078-2026",
    "titulo": "Polonia – Aparatos de control y prueba – Zakup, dostawa, instalacja i uruchomienie wysokoprzepustowego urządzenia do analizy oddziaływań biomolekularnych metodą interferometrii biowarstwowej (BLI), wr",
    "fuente": "TED",
@@ -1712,14 +1862,6 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:827476-2026",
-   "titulo": "Francia – Servicios relacionados con la flora y fauna marina – Marché public portant sur le déploiement d’une flottille de cinq planeurs équipés de capteurs dans le cadre d’une expédition océanographi",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
    "id": "ted:826544-2026",
    "titulo": "Alemania – Equipo de laboratorio, óptico y de precisión (excepto gafas) – cPLASMA 2.600 Upgrade - PR1317262-2350-W",
    "fuente": "TED",
@@ -1736,14 +1878,6 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:826131-2026",
-   "titulo": "Alemania – Servicios de hospedaje de operación de sitios web www – Lernplattform ILIAS - PR1272158-9753-I",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
    "id": "ted:825410-2026",
    "titulo": "Alemania – Unidades de memoria – Speichersystem zur Erweiterung bzw. Erneuerung des zentralen Experiment-Datenarchives",
    "fuente": "TED",
@@ -1752,313 +1886,281 @@
    "situacion": "desconocida"
   },
   {
-   "id": "ted:822042-2026",
-   "titulo": "Alemania – Trabajos de instalación de cableado y accesorios eléctricos – Elektro 70-00371-3850-442 - PR1341215-3850-B",
+   "id": "ted:826131-2026",
+   "titulo": "Alemania – Servicios de hospedaje de operación de sitios web www – Lernplattform ILIAS - PR1272158-9753-I",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "desconocida"
   },
   {
-   "id": "ted:821697-2026",
-   "titulo": "Alemania – Impresos y productos relacionados – Rahmenvereinbarung zur Lieferleistung von gebrandeten Merchandise-Artikeln",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822550-2026",
-   "titulo": "Alemania – Servicios de consultoría en integración de software – Rahmenvertrag Anlageneinbindung MES System - PR1242292-9940",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820568-2026",
-   "titulo": "Alemania – Trabajos de colocación de cartón-yeso – Trockenbauarbeiten 70-00482-2180-310 - PR1292746-2180-B",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:821755-2026",
-   "titulo": "Francia – Instrumentos para vehículos – Marché portant sur l’acquisition de 23 capteurs océanographiques, de 4 échantillonneurs passifs de métaux sur mouillage et de 3 échantillonneurs ADN environneme",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:822877-2026",
-   "titulo": "Alemania – Ordenadores portátiles – Business-Notebook Rahmenvereinbarung - PR1248160-9782-I",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:821515-2026",
-   "titulo": "Alemania – Máquinas diversas para usos especiales – Single wafer cleaning tool (IMS-11) - PR1158786-2380-P",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820664-2026",
-   "titulo": "Bélgica – Equipo y aparatos eléctricos – DC Power Converters Uni-polar for MYRRHA Phase I (MINERVA) 100 MeV proton LINAC",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:821693-2026",
-   "titulo": "Alemania – Microscopios – Viventis Deep - LEICA",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:824193-2026",
-   "titulo": "Alemania – Equipo de instrumentación y control – Deformation Measurement System",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:820611-2026",
-   "titulo": "Alemania – Maquinaria y aparatos microelectrónicos – Mikrodispenser - PR1259028-3240-W",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "bdns:944967",
-   "titulo": "Convocatoria instrumental Guatemala 2026 INTERCOONECTA Conocimiento e innovación para una gobernanza migratoria con enfoque de derechos en Mesoamérica (Fase 2)",
+   "id": "bdns:945280",
+   "titulo": "PROGRAMA PROPIO - ANEXO I: AYUDAS PARA ESTUDIOS DE MÁSTER OFICIAL E INICIACIÓN A LA INVESTIGACIÓN",
    "fuente": "BDNS",
    "puntuacion": 0,
    "motivos": [
-    "objeto (débil): innova",
-    "ámbito estatal",
-    "no admite empresas (-3): PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+    "objeto (débil): investigacion",
+    "convocante de la Comunitat Valenciana",
+    "no admite empresas (-3): PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
    ],
    "situacion": "abierta"
   },
   {
-   "id": "bdns:944945",
-   "titulo": "III edición de la convocatoria de ayudas de la Cátedra de Materiales Avanzados para la Industria de Semiconductores y Circuitos Integrados (PERTE Chip) para cursar el Máster de Formación Permanente Mu",
+   "id": "bdns:945249",
+   "titulo": "Resolución concesión subvención directa al Instituto Valenciano de la Edificación para el fomento de la innovación en el ámbito del urbanismo en el ejercicio 2026",
    "fuente": "BDNS",
    "puntuacion": 0,
    "motivos": [
-    "objeto: semiconduc",
+    "objeto (débil): innova, investigacion",
     "convocante de la Comunitat Valenciana",
-    "no admite empresas (-3): PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-    "veto (-2): catedra"
+    "no admite empresas (-3): PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
    ],
    "situacion": "desconocida"
   },
   {
-   "id": "placsp:2.2026",
-   "titulo": "Obras de mejora en la fuente y sus alrededores en Hontoria de la Cantera",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:P4106100C-2026/000112-PAAS",
-   "titulo": "Asfaltado de varias calles de Marinaleda y Matarredonda (Sevilla)",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:FPNCYL-46/2026",
-   "titulo": "Servicio de atención al público, información e interpretación para visitantes en la Casa del Parque del Cañón de rio Lobos y el Aula del rio del Rincón del Rio Lobos  años 2027-2028",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:271/2026",
-   "titulo": "contratación del servicio \"Concilia en San Miguel de Salinas 2025-2026\"",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:GPEX26013",
-   "titulo": "Servicios de entrevistas personales y/o pruebas cualitativas para la selección de recursos humanos para GPEX",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:FPNCYL-43/2026",
-   "titulo": "Servicio de atención al público, información e interpretación para visitantes en las Casas del Parque El Risquillo y Pinos Cimeros (Ávila) años 2027-2028",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:2025/C003/000002",
-   "titulo": "Contratación de la obra de Humanización, mejora de la seguridad viaria y accesibilidad del viario de la Playa de Gandarío (Cornide-Bergondo). Obra incluida en el Plan provincial de cooperación a las o",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:42/2026",
-   "titulo": "Gestión integral de los servicios municipales de educación infantil de primer ciclo (0-3 años) en el centro público EI Sa Sitra del municipio de Porreres.",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:PR.028/2026",
-   "titulo": "Contrato de los servicios bancarios y financieros y de apoyo a la gestión de la Universidad de Extremadura",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:CZ-2026-03-SE",
-   "titulo": "Renovación de los equipos de las oficinas y mantenimeinto de equipos de climatización en instalaciones de Aguas de Cieza, S.A.",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:1301352J",
-   "titulo": "Servicio de creación artística de figuras del belén municipal",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:E2025012908",
-   "titulo": "Servicio de reposición y mejora de carreteras y vías rurales en el Parque Rural de Teno.",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:26INV041",
-   "titulo": "Asesoramiento Jurídico",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:1657265H",
-   "titulo": "Contrato de suministro de material ferretería para el Programa de Apoyo activo al Empleo en Castilla-La Mancha convocatoria 2026. expte. 104-2026",
-   "fuente": "PLACSP",
+   "id": "bdns:945239",
+   "titulo": "RESOLUCIÓN DE LA CONSELLERA DE INDÚSTRIA, TURISMO, INNOVACION Y COMERCIO POR LA QUE SE REGULA Y CONCEDE UNA SUBVENCIÓN DIRECTA A LA ASOCIACIÓN ESPAI AERO COMUNITAT VALENCIANA PARA EL IMPULSO DEL PROGR",
+   "fuente": "BDNS",
    "puntuacion": 0,
    "motivos": [
-    "organismo prioritario (alba) ignorado: el objeto no aporta ninguna señal"
+    "objeto: aeroespacial",
+    "convocante de la Comunitat Valenciana",
+    "no admite empresas (-3): PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "veto (-2): asociacion, turismo"
    ],
-   "situacion": "desconocida"
+   "situacion": "abierta"
   },
   {
-   "id": "placsp:2539/2026",
-   "titulo": "Mejoras en caminos municipales debido a los temporales en el Ayuntamiento de Cerdedo Cotobade",
+   "id": "placsp:6704/2026",
+   "titulo": "Suministro e instalación de dos compresores de climatización en la zona de Policía Local del edificio del Ayuntamiento de Paracuellos de Jarama sito en la Plaza de San Pedro",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "desconocida"
   },
   {
-   "id": "placsp:1642052D",
-   "titulo": "Contrato de Suministro, mediante arrendamiento, de casetas de obra y aseos químicos para el Programa de Apoyo Activo al Empleo, convocatoria 2026. Expte. 92-2026",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [
-    "organismo prioritario (alba) ignorado: el objeto no aporta ninguna señal"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "placsp:994-1/2026",
-   "titulo": "Contrato de servicios de delegado de protección de datos y asesoramiento al Excmo. Ayuntamiento de Viso del Marques",
+   "id": "placsp:17835/2026",
+   "titulo": "Asistencia técnica, documental, informática y administrativa a la inspección tributaria municipal, sin ejercicio de potestades públicas.",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "desconocida"
   },
   {
-   "id": "placsp:3067903C",
-   "titulo": "Obras necesarias para la renovación de determinadas redes eléctricas y sustitución de luminarias del alumbrado público del municipio d'Alginet",
+   "id": "placsp:2026/ASI_08/000002-1",
+   "titulo": "Obras de mejora en el Museo Arqueológico Municipal del municipio de Espera",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "plazo_cerrado"
   },
   {
-   "id": "placsp:12117/2026",
-   "titulo": "Contratación del servicio de actividades de conciliación familiar al amparo de las disposiciones del \"Plan de Corresponsables\" del Ayuntamiento de Siero.",
+   "id": "placsp:2634/2024",
+   "titulo": "Sustitución de carpinterías de la Residencia de Mayores de \"El Gurugú\", actuación incluida en el Plan Cádiz Marcha de la Diputación Provincial de Cádiz 2024.",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "plazo_cerrado"
   },
   {
-   "id": "placsp:MY26/ICTS/S/89",
-   "titulo": "Suministro de sistema de grabado mediante haz iónico (Ion beam Etching - IBE)",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:20260625-00252",
-   "titulo": "Servicios de diseño, producción, montaje y desmontaje del stand de Ineco en el evento Passenger Terminal 2027",
-   "fuente": "PLACSP",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "plazo_cerrado"
-  },
-  {
-   "id": "placsp:10405/2026",
-   "titulo": "Arrendamiento de local en Correntías Medias para Centro Social de Mayores.",
+   "id": "placsp:366/2026",
+   "titulo": "Adquisicion mini excavadora hidraulica con orugas con cabezal desbrozador",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "desconocida"
   },
   {
-   "id": "placsp:MY26/ICTS/S/88",
-   "titulo": "Suministro de sistema de litografía por escritura directa mediante láser (Direct Laser Writing, DLW)",
+   "id": "placsp:2026/296",
+   "titulo": "Enajenación de madera correspondiente al monte de utilidad pública Nº 412",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:40/2026",
+   "titulo": "Suministro de material promocional y merchandising para las acciones desarrolladas por SPET, Turismo de Tenerife S.A.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2538/2026",
+   "titulo": "Redacción de proyecto técnico, dirección de obra y la coordinación de seguridad y salud de la obra de mejora y acondicionamiento del polideportivo municipal de Porcuna.",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "plazo_cerrado"
   },
   {
-   "id": "placsp:2026Gr300070",
-   "titulo": "Contratación de suministro de material de ferretería para el Centro Penitenciario Las Palmas II",
+   "id": "placsp:232/2026",
+   "titulo": "Suministro y montaje de la cubierta de panel sándwich",
    "fuente": "PLACSP",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:2754/2026",
+   "titulo": "obras de instalación de climatización y ventilación en nave municipal par actividades y eventos",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:SEC 010/2026-16",
+   "titulo": "Cuatro vehículos eléctricos recolectores de residuos sólidos urbanos de cuatro metros cúbicos",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:66/2026",
+   "titulo": "Asistencia técnica especializada y soporte a la Unidad de Gestión FEDER del Ayuntamiento de Cuenca para la gestión, seguimiento, control y justificación de la senda financiera del PAI Cuenca 2030.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:DIN-386/2026",
+   "titulo": "Actuaciones En Calles De Rodaje Y Sobreanchos.- Aeropuerto De Vitoria",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:DIN-323/2026",
+   "titulo": "Electrificación Del Servicio De Transporte Del Aeropuerto Adolfo Suarez Madrid Barajas - Infraestructuras",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026/AR42U/00002603E",
+   "titulo": "Varias UCOS.S.A. Sostenimiento de depuradoras.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:26AAD400",
+   "titulo": "Prestación de determinados servicios bancarios por entidades financieras para el Museo Nacional del Prado.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:1560/2026",
+   "titulo": "Suministro y montaje de parque infantil en La Serratella de La Pobla Llarga (Valencia)",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:2026/3120014888/204",
+   "titulo": "Servicios informáticos para la Oficina de Gobierno TI de Fundae",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:19/2026 XSARA",
+   "titulo": "Suministro de herramientas eléctricas-hidráulicas de rescate para las intervenciones del CBPC.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:13027/2026",
+   "titulo": "Suministro e instalación avanzada de un subsistema de almacenamiento de segundo nivel para el sistema de almacenamiento inmutable ARKEO de la CARM.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:26PCSV004",
+   "titulo": "Asistencia técnica para elaboración de recomendaciones técnicas para aplicación de instrumentos de la regulación del ruido en zonas urbanas con conflicto acústico.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:SUMIN-2026000139",
+   "titulo": "Contrato de suministro y gestión de excedentes de energía eléctrica del Ayuntamiento de Granada (3 lotes)",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026/CON/S899/00004",
+   "titulo": "Suministro de tracto sucesivo en función de las necesidades y precios unitarios de repuestos para maquinaria.",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "plazo_cerrado"
+  },
+  {
+   "id": "placsp:CP00152/2024",
+   "titulo": "Contratación mixta del Servicio de externalización en modalidad de outsourcing de la administración de servidores, aplicaciones, el soporte informático dedicado al puesto de trabajo y el suministro de",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026/10030V",
+   "titulo": "Prestación del servicio de especialidades técnicas en Prevención de Riesgos Laborales, años 2027-2028 (prorrogables 2029-2030) del Ayuntamiento de Torrelavega, Patronato Municipal de Educación y Centr",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2026/00019780S",
+   "titulo": "Concesión de servicios de gestión de la estación de transferencia de residuos de envases (vidrio y papel-cartón) provenientes de la recogida selectiva",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:2020/3120014888/204",
+   "titulo": "Servicios informáticos para la Oficina de Gobierno TI de Fundae",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:SSCC PA 316/26",
+   "titulo": "Servicio integral de esterilización del Hospital Comarcal de Inca",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "placsp:1342650R",
+   "titulo": "Servicio de gestión de nómina y recursos humanos mediante solución informática en la nube del Ayuntamiento de Alcantarilla",
+   "fuente": "PLACSP",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
   }
  ]
 }
