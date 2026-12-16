@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-16T13:02:10+00:00",
+ "generado": "2026-12-16T16:16:47+00:00",
  "ejecucion": {
   "estado": "incompleta",
-  "inicio": "2026-12-16T13:01:50+00:00",
+  "inicio": "2026-12-16T16:16:20+00:00",
   "fuentes_no_completadas": [
    "placsp"
   ],
@@ -11,7 +11,9 @@
    "placsp"
   ],
   "disparo": {
-   "evento": "workflow_dispatch"
+   "evento": "schedule",
+   "prevista": "2026-12-16T05:40+00:00",
+   "retraso_h": 10.6
   },
   "fuentes": {
    "boe": {
@@ -20,7 +22,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 180,
     "anuncios": 17,
-    "segundos": 0.97,
+    "segundos": 1.13,
     "peticiones": 1,
     "bytes": 227809,
     "detenida": true,
@@ -34,7 +36,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 300,
     "anuncios": 57,
-    "segundos": 7.59,
+    "segundos": 7.09,
     "peticiones": 6,
     "bytes": 717606,
     "detenida": true,
@@ -47,14 +49,14 @@
     "desde": "2026-12-16",
     "hasta": "2026-12-16",
     "plazo_s": 300,
-    "anuncios": 0,
-    "segundos": 1.21,
-    "peticiones": 2,
-    "bytes": 7076,
+    "anuncios": 16,
+    "segundos": 9.13,
+    "peticiones": 19,
+    "bytes": 181380,
     "detenida": true,
     "salud": "operativa",
     "motivo_salud": "",
-    "registros_brutos": 7
+    "registros_brutos": 313
    },
    "buzon": {
     "estado": "omitida",
@@ -70,7 +72,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 180,
     "anuncios": 120,
-    "segundos": 7.1,
+    "segundos": 7.3,
     "peticiones": 6,
     "bytes": 906607,
     "detenida": true,
@@ -126,7 +128,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 3600,
     "anuncios": 0,
-    "segundos": 1.98,
+    "segundos": 0.96,
     "peticiones": 1,
     "bytes": 0,
     "detenida": true,
@@ -147,7 +149,7 @@
    "cubierto_hasta": null,
    "bytes": 227809,
    "peticiones": 1,
-   "segundos": 0.97,
+   "segundos": 1.13,
    "registros_brutos": 17,
    "registros_en_ventana": 17
   },
@@ -159,7 +161,7 @@
    "cubierto_hasta": null,
    "bytes": 717606,
    "peticiones": 6,
-   "segundos": 7.59,
+   "segundos": 7.09,
    "registros_brutos": 61,
    "registros_en_ventana": 57
   },
@@ -169,11 +171,11 @@
    "ultima_ejecucion": "2026-12-16",
    "ultima_con_resultados": "2026-12-16",
    "cubierto_hasta": null,
-   "bytes": 7076,
-   "peticiones": 2,
-   "segundos": 1.21,
-   "registros_brutos": 7,
-   "registros_en_ventana": 0
+   "bytes": 181380,
+   "peticiones": 19,
+   "segundos": 9.13,
+   "registros_brutos": 313,
+   "registros_en_ventana": 16
   },
   "buzon": {
    "estado": "omitida",
@@ -187,7 +189,7 @@
    "cubierto_hasta": null,
    "bytes": 906607,
    "peticiones": 6,
-   "segundos": 7.1,
+   "segundos": 7.3,
    "registros_brutos": 120,
    "registros_en_ventana": 120,
    "detalle": {
@@ -241,7 +243,7 @@
    "cubierto_hasta": "2026-12-14",
    "bytes": 0,
    "peticiones": 1,
-   "segundos": 1.98,
+   "segundos": 0.96,
    "registros_brutos": 0,
    "registros_en_ventana": 0
   }
@@ -249,7 +251,7 @@
  "metricas": {
   "boe": {
    "estado": "ok",
-   "segundos": 0.97,
+   "segundos": 1.13,
    "peticiones": 1,
    "bytes": 227809,
    "anuncios": 17,
@@ -257,7 +259,7 @@
   },
   "ted": {
    "estado": "ok",
-   "segundos": 7.59,
+   "segundos": 7.09,
    "peticiones": 6,
    "bytes": 717606,
    "anuncios": 57,
@@ -265,10 +267,10 @@
   },
   "bdns": {
    "estado": "ok",
-   "segundos": 1.21,
-   "peticiones": 2,
-   "bytes": 7076,
-   "anuncios": 0,
+   "segundos": 9.13,
+   "peticiones": 19,
+   "bytes": 181380,
+   "anuncios": 16,
    "detenida": true
   },
   "buzon": {
@@ -281,7 +283,7 @@
   },
   "portales": {
    "estado": "ok",
-   "segundos": 7.1,
+   "segundos": 7.3,
    "peticiones": 6,
    "bytes": 906607,
    "anuncios": 120,
@@ -289,7 +291,7 @@
   },
   "placsp": {
    "estado": "ok",
-   "segundos": 1.98,
+   "segundos": 0.96,
    "peticiones": 1,
    "bytes": 0,
    "anuncios": 0,
@@ -331,20 +333,25 @@
   }
  ],
  "totales": {
-  "brutos": 194,
+  "brutos": 210,
   "duplicados": 0,
-  "candidatos": 25,
-  "ayudas": 0,
+  "candidatos": 27,
+  "ayudas": 2,
   "oportunidades_abiertas": 2,
-  "nuevos": 0,
+  "nuevos": 2,
   "ya_enviados": 25,
-  "pendientes_entrega": 84,
-  "descartados": 169,
+  "pendientes_entrega": 86,
+  "descartados": 183,
   "avisos_buzon": 0,
   "urgentes": 0
  },
  "buzon_configurado": false,
  "incidencias": [
+  {
+   "fuente": "programacion",
+   "error": "deriva horaria: la ejecución programada para 2026-12-16T05:40+00:00 arrancó con 10.6 h de retraso; el fichero puede no estar publicado cuando lo lea la tarea",
+   "estado": "degradada"
+  },
   {
    "fuente": "placsp",
    "error": "degradada: la fuente no trae datos posteriores al 2026-12-14 (recurso sin cambios desde la última lectura): faltan 1 días laborables (2026-12-15); se leerán cuando publique",
@@ -357,7 +364,80 @@
   }
  ],
  "avisos": [],
- "candidatos": [],
+ "candidatos": [
+  {
+   "id": "bdns:949210",
+   "fuente": "BDNS",
+   "clase": "ayuda",
+   "fecha_publicacion": "2026-12-16",
+   "ambito": "ESTADO",
+   "organismo": "MINISTERIO DE INDUSTRIA Y TURISMO / DIRECCIÓN GENERAL DE PROGRAMAS INDUSTRIALES",
+   "titulo": "CONCESIÓN DIRECTA DE UN ANTICIPO REEMBOLSABLE EN LA FORMA DE PRÉSTAMO A LA EMPRESA AIRBUS HELICOPTERS ESPAÑA, S.A.U. PARA EL DESARROLLO TECNOLÓGICO E INDUSTRIAL DEL PROGRAMA ESPECIAL DE MODERNIZACIÓN PROCESO DE OBTENCIÓN DE HELICÓPTEROS",
+   "objeto": "Defensa",
+   "bases_reguladoras": "Real Decreto 1014/2026, de 18 de noviembre, por el que se establecen las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos a varias empresas para el desarrollo tecnológico e industrial de varios programas espec",
+   "expediente": "949210",
+   "importe": 157000000,
+   "beneficiarios": "GRAN EMPRESA",
+   "regiones": "ES - ESPAÑA",
+   "sectores": "INDUSTRIA MANUFACTURERA",
+   "fecha_inicio": "",
+   "fecha_limite": "",
+   "cpv": [],
+   "enlaces": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949210",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24304"
+   ],
+   "puntuacion": 4,
+   "rama": "ayuda",
+   "motivos": [
+    "objeto (débil): tecnologic, industrial",
+    "ámbito estatal",
+    "admite empresas"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "salud_fuente": "operativa",
+   "fuente_id": "949210",
+   "urgente": false
+  },
+  {
+   "id": "bdns:949209",
+   "fuente": "BDNS",
+   "clase": "ayuda",
+   "fecha_publicacion": "2026-12-16",
+   "ambito": "ESTADO",
+   "organismo": "MINISTERIO DE INDUSTRIA Y TURISMO / DIRECCIÓN GENERAL DE PROGRAMAS INDUSTRIALES",
+   "titulo": "CONCESIÓN DIRECTA DE UN ANTICIPO REEMBOLSABLE EN LA FORMA DE PRÉSTAMO A LA EMPRESA AIRBUS HELICOPTERS ESPAÑA, S.A.U. PARA EL DESARROLLO TECNOLÓGICO E INDUSTRIAL DEL PROGRAMA ESPECIAL DE MODERNIZACIÓN - MODERNIZACIÓN Y DESARROLLO EVOLUTIVO NH-90",
+   "objeto": "Defensa",
+   "bases_reguladoras": "Real Decreto 1014/2026, de 18 de noviembre, por el que se establecen las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos a varias empresas para el desarrollo tecnológico e industrial de varios programas espec",
+   "expediente": "949209",
+   "importe": 200000000,
+   "beneficiarios": "GRAN EMPRESA",
+   "regiones": "ES - ESPAÑA",
+   "sectores": "INDUSTRIA MANUFACTURERA",
+   "fecha_inicio": "",
+   "fecha_limite": "",
+   "cpv": [],
+   "enlaces": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949209",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24304"
+   ],
+   "puntuacion": 4,
+   "rama": "ayuda",
+   "motivos": [
+    "objeto (débil): tecnologic, industrial",
+    "ámbito estatal",
+    "admite empresas"
+   ],
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "salud_fuente": "operativa",
+   "fuente_id": "949209",
+   "urgente": false
+  }
+ ],
  "pendientes_entrega": [
   {
    "id": "placsp:24-406",
@@ -388,7 +468,7 @@
    "motivo_situacion": "plazo vencido el 2025-01-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 25,
+   "veces_ofrecida": 26,
    "nuevo_hoy": false,
    "fuente_id": "24-406",
    "urgente": false
@@ -420,7 +500,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 25,
+   "veces_ofrecida": 26,
    "nuevo_hoy": false,
    "fuente_id": "802502-2026",
    "urgente": false
@@ -453,7 +533,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 25,
+   "veces_ofrecida": 26,
    "nuevo_hoy": false,
    "fuente_id": "802713-2026",
    "urgente": false
@@ -485,7 +565,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 24,
+   "veces_ofrecida": 25,
    "nuevo_hoy": false,
    "fuente_id": "35641/27",
    "urgente": false
@@ -519,7 +599,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 24,
+   "veces_ofrecida": 25,
    "nuevo_hoy": false,
    "fuente_id": "805865-2026",
    "urgente": false
@@ -554,7 +634,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 24,
+   "veces_ofrecida": 25,
    "nuevo_hoy": false,
    "fuente_id": "806653-2026",
    "urgente": false
@@ -587,7 +667,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-11",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false,
    "fuente_id": "1108",
    "urgente": false
@@ -619,7 +699,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false,
    "fuente_id": "1301-13A-1-2027-17267 (GAS-121/2026)",
    "dias_laborables_plazo": 2,
@@ -655,7 +735,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false,
    "fuente_id": "2026/107003L",
    "urgente": false
@@ -687,7 +767,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-05",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false,
    "fuente_id": "2026/ETSAE0904/00000685E",
    "urgente": false
@@ -720,7 +800,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false,
    "fuente_id": "MY26/IUTQ/S/99",
    "urgente": false
@@ -760,7 +840,7 @@
    "motivo_situacion": "en plazo hasta el 2027-01-13",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "944118",
    "dias_laborables_plazo": 20,
@@ -793,7 +873,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "1917991C",
    "urgente": false
@@ -828,7 +908,7 @@
    "motivo_situacion": "plazo 2026-12-20 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "28/26",
    "dias_laborables_plazo": 2,
@@ -862,7 +942,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "808239-2026",
    "urgente": false
@@ -896,7 +976,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "811064-2026",
    "urgente": false
@@ -942,7 +1022,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false,
    "fuente_id": "812527-2026",
    "urgente": false
@@ -980,7 +1060,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false,
    "fuente_id": "815727-2026",
    "urgente": false
@@ -1016,7 +1096,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false,
    "fuente_id": "817415-2026",
    "urgente": false
@@ -1049,7 +1129,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false,
    "fuente_id": "821645-2026",
    "urgente": false
@@ -1099,7 +1179,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false,
    "fuente_id": "823926-2026",
    "urgente": false
@@ -1131,7 +1211,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false,
    "fuente_id": "2026/EA22/00001683E",
    "urgente": false
@@ -1165,7 +1245,7 @@
    "motivo_situacion": "plazo 2027-01-25 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false,
    "fuente_id": "26/26",
    "dias_laborables_plazo": 28,
@@ -1198,7 +1278,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false,
    "fuente_id": "ASU/2026/153",
    "urgente": false
@@ -1231,7 +1311,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false,
    "fuente_id": "825463-2026",
    "urgente": false
@@ -1274,7 +1354,7 @@
    "motivo_situacion": "plazo 2026-12-28 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 17,
+   "veces_ofrecida": 18,
    "nuevo_hoy": false,
    "fuente_id": "2026/SP03038000/00003276E",
    "dias_laborables_plazo": 8,
@@ -1309,7 +1389,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 17,
+   "veces_ofrecida": 18,
    "nuevo_hoy": false,
    "fuente_id": "828980-2026",
    "urgente": false
@@ -1345,7 +1425,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 17,
+   "veces_ofrecida": 18,
    "nuevo_hoy": false,
    "fuente_id": "829818-2026",
    "urgente": false
@@ -1381,7 +1461,7 @@
    "motivo_situacion": "plazo 2027-01-13 sin verificar en TED",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false,
    "fuente_id": "834475-2026",
    "dias_laborables_plazo": 20,
@@ -1415,7 +1495,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false,
    "fuente_id": "834727-2026",
    "urgente": false
@@ -1451,7 +1531,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false,
    "fuente_id": "835082-2026",
    "urgente": false
@@ -1484,7 +1564,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false,
    "fuente_id": "2026-16-SU-CIIAE",
    "urgente": false
@@ -1518,7 +1598,7 @@
    "motivo_situacion": "plazo 2026-12-16 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false,
    "fuente_id": "5100078417 SUMINISTRO DE GRUA Y ELECTROIMAN",
    "dias_laborables_plazo": 0,
@@ -1557,7 +1637,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false,
    "fuente_id": "839556-2026",
    "urgente": false
@@ -1593,7 +1673,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false,
    "fuente_id": "842924-2026",
    "urgente": false
@@ -1625,7 +1705,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false,
    "fuente_id": "843621-2026",
    "urgente": false
@@ -1659,7 +1739,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false,
    "fuente_id": "847983-2026",
    "urgente": false
@@ -1693,7 +1773,7 @@
    "motivo_situacion": "plazo 2027-01-14 sin verificar en TED",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false,
    "fuente_id": "849326-2026",
    "dias_laborables_plazo": 21,
@@ -1727,7 +1807,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false,
    "fuente_id": "850476-2026",
    "urgente": false
@@ -1763,7 +1843,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false,
    "fuente_id": "851762-2026",
    "urgente": false
@@ -1799,7 +1879,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-03",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false,
    "fuente_id": "851812-2026",
    "urgente": false
@@ -1832,7 +1912,7 @@
    "motivo_situacion": "plazo 2026-12-23 sin verificar en TED",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false,
    "fuente_id": "852683-2026",
    "dias_laborables_plazo": 5,
@@ -1864,7 +1944,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "ASU/2026/146",
    "urgente": false
@@ -1896,7 +1976,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "26/34015 BIS",
    "urgente": false
@@ -1931,7 +2011,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "26/ANT/57962",
    "dias_laborables_plazo": 2,
@@ -1966,7 +2046,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "5100079919 - MOT Adq. utillajes biela",
    "dias_laborables_plazo": 2,
@@ -2001,7 +2081,7 @@
    "motivo_situacion": "plazo 2027-01-11 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "ASU/2026/146",
    "dias_laborables_plazo": 18,
@@ -2034,7 +2114,7 @@
    "motivo_situacion": "plazo 2026-12-22 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "ASU/2026/155",
    "dias_laborables_plazo": 4,
@@ -2069,7 +2149,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "857517-2026",
    "urgente": false
@@ -2104,7 +2184,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "858637-2026",
    "urgente": false
@@ -2137,7 +2217,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false,
    "fuente_id": "859583-2026",
    "urgente": false
@@ -2177,7 +2257,7 @@
    "motivo_situacion": "en plazo hasta el 2026-12-31",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 9,
+   "veces_ofrecida": 10,
    "nuevo_hoy": false,
    "fuente_id": "948241",
    "dias_laborables_plazo": 11,
@@ -2212,7 +2292,7 @@
    "motivo_situacion": "plazo 2026-12-21 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 9,
+   "veces_ofrecida": 10,
    "nuevo_hoy": false,
    "fuente_id": "2026-02699",
    "dias_laborables_plazo": 3,
@@ -2253,7 +2333,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false,
    "fuente_id": "948480",
    "urgente": false
@@ -2293,7 +2373,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false,
    "fuente_id": "948495",
    "urgente": false
@@ -2333,7 +2413,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false,
    "fuente_id": "948503",
    "urgente": false
@@ -2364,7 +2444,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false,
    "fuente_id": "2026/SP03038000/00003276E",
    "urgente": false
@@ -2397,9 +2477,89 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false,
    "fuente_id": "867195-2026",
+   "urgente": false
+  },
+  {
+   "id": "bdns:949209",
+   "fuente": "BDNS",
+   "clase": "ayuda",
+   "fecha_publicacion": "2026-12-16",
+   "ambito": "ESTADO",
+   "organismo": "MINISTERIO DE INDUSTRIA Y TURISMO / DIRECCIÓN GENERAL DE PROGRAMAS INDUSTRIALES",
+   "titulo": "CONCESIÓN DIRECTA DE UN ANTICIPO REEMBOLSABLE EN LA FORMA DE PRÉSTAMO A LA EMPRESA AIRBUS HELICOPTERS ESPAÑA, S.A.U. PARA EL DESARROLLO TECNOLÓGICO E INDUSTRIAL DEL PROGRAMA ESPECIAL DE MODERNIZACIÓN - MODERNIZACIÓN Y DESARROLLO EVOLUTIVO NH-90",
+   "objeto": "Defensa",
+   "bases_reguladoras": "Real Decreto 1014/2026, de 18 de noviembre, por el que se establecen las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos a varias empresas para el desarrollo tecnológico e industrial de varios programas espec",
+   "expediente": "949209",
+   "importe": 200000000,
+   "beneficiarios": "GRAN EMPRESA",
+   "regiones": "ES - ESPAÑA",
+   "sectores": "INDUSTRIA MANUFACTURERA",
+   "fecha_inicio": "",
+   "fecha_limite": "",
+   "cpv": [],
+   "enlaces": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949209",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24304"
+   ],
+   "puntuacion": 4,
+   "rama": "ayuda",
+   "motivos": [
+    "objeto (débil): tecnologic, industrial",
+    "ámbito estatal",
+    "admite empresas"
+   ],
+   "salud_fuente": "operativa",
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "primera_deteccion": "2026-12-16",
+   "dias_pendiente": 0,
+   "veces_ofrecida": 1,
+   "nuevo_hoy": true,
+   "fuente_id": "949209",
+   "urgente": false
+  },
+  {
+   "id": "bdns:949210",
+   "fuente": "BDNS",
+   "clase": "ayuda",
+   "fecha_publicacion": "2026-12-16",
+   "ambito": "ESTADO",
+   "organismo": "MINISTERIO DE INDUSTRIA Y TURISMO / DIRECCIÓN GENERAL DE PROGRAMAS INDUSTRIALES",
+   "titulo": "CONCESIÓN DIRECTA DE UN ANTICIPO REEMBOLSABLE EN LA FORMA DE PRÉSTAMO A LA EMPRESA AIRBUS HELICOPTERS ESPAÑA, S.A.U. PARA EL DESARROLLO TECNOLÓGICO E INDUSTRIAL DEL PROGRAMA ESPECIAL DE MODERNIZACIÓN PROCESO DE OBTENCIÓN DE HELICÓPTEROS",
+   "objeto": "Defensa",
+   "bases_reguladoras": "Real Decreto 1014/2026, de 18 de noviembre, por el que se establecen las normas reguladoras de la concesión directa de anticipos reembolsables en la forma de préstamos a varias empresas para el desarrollo tecnológico e industrial de varios programas espec",
+   "expediente": "949210",
+   "importe": 157000000,
+   "beneficiarios": "GRAN EMPRESA",
+   "regiones": "ES - ESPAÑA",
+   "sectores": "INDUSTRIA MANUFACTURERA",
+   "fecha_inicio": "",
+   "fecha_limite": "",
+   "cpv": [],
+   "enlaces": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949210",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24304"
+   ],
+   "puntuacion": 4,
+   "rama": "ayuda",
+   "motivos": [
+    "objeto (débil): tecnologic, industrial",
+    "ámbito estatal",
+    "admite empresas"
+   ],
+   "salud_fuente": "operativa",
+   "situacion": "desconocida",
+   "oportunidad_abierta": false,
+   "motivo_situacion": "sin plazo verificable",
+   "primera_deteccion": "2026-12-16",
+   "dias_pendiente": 0,
+   "veces_ofrecida": 1,
+   "nuevo_hoy": true,
+   "fuente_id": "949210",
    "urgente": false
   },
   {
@@ -2432,7 +2592,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "1397",
    "urgente": false
@@ -2469,7 +2629,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "890",
    "urgente": false
@@ -2512,7 +2672,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/24/OT/10030675/NRE",
    "urgente": false
@@ -2555,7 +2715,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/25/OT/10029450/ERA",
    "urgente": false
@@ -2601,7 +2761,7 @@
    "motivo_situacion": "plazo vencido el 2025-08-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/25/OT/10032813/SPA",
    "urgente": false
@@ -2644,7 +2804,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/25/OT/10033007/VML",
    "urgente": false
@@ -2687,7 +2847,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/25/OT/10033034/JGO",
    "urgente": false
@@ -2730,7 +2890,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/25/OT/10033473/YMA",
    "urgente": false
@@ -2773,7 +2933,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10033393/JPK",
    "urgente": false
@@ -2816,7 +2976,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10034440/SCD",
    "urgente": false
@@ -2859,7 +3019,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10034713/AJI",
    "urgente": false
@@ -2905,7 +3065,7 @@
    "motivo_situacion": "plazo vencido el 2026-04-24",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10034822/AJI",
    "urgente": false
@@ -2948,7 +3108,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10034847/JPK",
    "urgente": false
@@ -2994,7 +3154,7 @@
    "motivo_situacion": "plazo vencido el 2026-05-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10034921/PDT",
    "urgente": false
@@ -3037,7 +3197,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035181/JGO",
    "urgente": false
@@ -3083,7 +3243,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-15",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035495/JGO",
    "urgente": false
@@ -3129,7 +3289,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-16",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035546/GRD",
    "urgente": false
@@ -3176,7 +3336,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-09",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035629/JGO",
    "urgente": false
@@ -3222,7 +3382,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035754/JPK",
    "urgente": false
@@ -3269,7 +3429,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-23",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/10035760/JGO",
    "urgente": false
@@ -3315,7 +3475,7 @@
    "motivo_situacion": "plazo vencido el 2026-06-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/70001498/VML",
    "urgente": false
@@ -3361,7 +3521,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/70001544/LLU",
    "urgente": false
@@ -3406,7 +3566,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-14",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false,
    "fuente_id": "IO/26/OT/70001584/EBT",
    "urgente": false
@@ -3439,7 +3599,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false,
    "fuente_id": "1657173E",
    "urgente": false
@@ -3507,7 +3667,7 @@
    "motivo_situacion": "en plazo hasta el 2027-02-19",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false,
    "fuente_id": "872613-2026",
    "dias_laborables_plazo": 47,
@@ -3571,7 +3731,7 @@
    "motivo_situacion": "en plazo hasta el 2027-01-28",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false,
    "fuente_id": "874244-2026",
    "dias_laborables_plazo": 31,
@@ -3646,6 +3806,28 @@
    "puntuacion": 2,
    "motivos": [
     "CPV núcleo 71320000"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "bdns:949212",
+   "titulo": "DESIERTA Línea de ayudas directas a empresarios y profesionales. Real Decreto-Ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciud",
+   "fuente": "BDNS",
+   "puntuacion": 1,
+   "motivos": [
+    "territorio correcto, pero el objeto no dice nada",
+    "admite empresas"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "bdns:949175",
+   "titulo": "Línea de ayudas directas a empresarios y profesionales. Real Decreto-Ley 22/2026, de 1 de septiembre, por el que se aprueban medidas urgentes de carácter social y económico de apoyo a la ciudad de Ceu",
+   "fuente": "BDNS",
+   "puntuacion": 1,
+   "motivos": [
+    "territorio correcto, pero el objeto no dice nada",
+    "admite empresas"
    ],
    "situacion": "desconocida"
   },
@@ -4038,6 +4220,30 @@
    "puntuacion": 0,
    "motivos": [],
    "situacion": "abierta"
+  },
+  {
+   "id": "bdns:949163",
+   "titulo": "CONVENIO ENTRE EL MICIU Y EL IAC PARA LA EJECUCIÓN DEL PROYECTO “COMPONENTES DE LA INFRAESTRUCTURA Y DE LA ESTRUCTURA MECÁNICA DE LOS TELESCOPIOS MST2-5 (MST2-5-CTAON)”, COFINANCIADO POR FEDER",
+   "fuente": "BDNS",
+   "puntuacion": 0,
+   "motivos": [
+    "objeto (débil): innova, investigacion",
+    "ámbito estatal",
+    "no admite empresas (-3): PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+   ],
+   "situacion": "abierta"
+  },
+  {
+   "id": "bdns:949126",
+   "titulo": "Adecuación edificio para acoger Centro de Innovación Territorial (CIT).Fase 1. VENTA DEL MORO",
+   "fuente": "BDNS",
+   "puntuacion": 0,
+   "motivos": [
+    "objeto (débil): innova",
+    "convocante de la Comunitat Valenciana",
+    "no admite empresas (-3): PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+   ],
+   "situacion": "desconocida"
   },
   {
    "id": "iter:IO/26/OT/10036138/YLI",
@@ -4633,38 +4839,6 @@
    "puntuacion": 0,
    "motivos": [],
    "situacion": "abierta"
-  },
-  {
-   "id": "vahti:EF-201086",
-   "titulo": "Sisällöntuotanto- ja sisältömarkkinointipalvelut",
-   "fuente": "VAHTI",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
-  },
-  {
-   "id": "vahti:EF-201084",
-   "titulo": "Palvelumuotoilu, UX/UI-suunnittelu ja graafinen suunnittelu digitaalisessa ympäristössä sekä käyttäjäkokemuksen tutkiminen ja testaus",
-   "fuente": "VAHTI",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "abierta"
-  },
-  {
-   "id": "vahti:EF-201081",
-   "titulo": "Helsingin kaupungin sosiaali-, terveys- ja pelastustoimialan AVEKKI-koulutukset",
-   "fuente": "VAHTI",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "abierta"
-  },
-  {
-   "id": "vahti:EF-201078",
-   "titulo": "Finavia Oyj - Request For Information (RFI) - Airfield Lighting Control and Monitoring Systems (ALCMS)",
-   "fuente": "VAHTI",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "desconocida"
   }
  ],
  "alertas": [
@@ -4676,7 +4850,7 @@
   {
    "tipo": "cola_pendiente",
    "nivel": "media",
-   "texto": "84 pendientes de acuse (umbral 50); el más antiguo, del 2026-11-18"
+   "texto": "86 pendientes de acuse (umbral 50); el más antiguo, del 2026-11-18"
   }
  ],
  "indicadores": {
@@ -4737,8 +4911,12 @@
     }
    }
   },
-  "candidatos_por_fuente": {},
-  "candidatos_por_clase": {},
+  "candidatos_por_fuente": {
+   "BDNS": 2
+  },
+  "candidatos_por_clase": {
+   "ayuda": 2
+  },
   "rendimiento_por_fuente": {
    "boe": {
     "anuncios": 17,
@@ -4749,8 +4927,8 @@
     "candidatos": 0
    },
    "bdns": {
-    "anuncios": 0,
-    "candidatos": 0
+    "anuncios": 16,
+    "candidatos": 2
    },
    "buzon": {
     "anuncios": 0,
@@ -4768,19 +4946,23 @@
   "descartes_por_motivo": {
    "organismo prioritario (iter) ignorado: el objeto no aporta ninguna señal": 52,
    "CPV núcleo N": 8,
+   "territorio correcto, pero el objeto no dice nada": 7,
    "organismo prioritario (consejo superior de investigaciones cientificas) ignorado: el objet": 6,
    "veto (-N): mantenimiento, reparacion": 4,
+   "objeto (débil): innova, investigacion": 4,
    "veto (-N): mantenimiento": 3,
    "veto (-N): vigilancia": 2,
    "organismo prioritario (ciemat) ignorado: el objeto no aporta ninguna señal": 2,
+   "objeto (débil): investigacion": 2,
    "«acelerador» ignorado: CPV de informática": 1,
    "veto (-N): formacion": 1,
+   "objeto (débil): innova": 1,
    "entorno extremo: vacio": 1
   },
   "distribucion_ambito": {
    "—": 56,
    "internacional": 23,
-   "ESTADO": 3,
+   "ESTADO": 7,
    "AUTONOMICA": 2
   },
   "distribucion_cpv_division": {
@@ -4799,30 +4981,30 @@
    "51": 1
   },
   "edad_deteccion_dias": {
-   "mediana": null,
-   "maxima": null
+   "mediana": 0.0,
+   "maxima": 0
   },
   "cola_pendiente": {
-   "total": 84,
-   "mediana_dias": 7.0,
+   "total": 86,
+   "mediana_dias": 6.0,
    "maxima_dias": 28,
    "urgentes": 0
   },
   "coste_descarga": {
    "boe": {
-    "segundos": 0.97,
+    "segundos": 1.13,
     "bytes": 227809,
     "peticiones": 1
    },
    "ted": {
-    "segundos": 7.59,
+    "segundos": 7.09,
     "bytes": 717606,
     "peticiones": 6
    },
    "bdns": {
-    "segundos": 1.21,
-    "bytes": 7076,
-    "peticiones": 2
+    "segundos": 9.13,
+    "bytes": 181380,
+    "peticiones": 19
    },
    "buzon": {
     "segundos": 0,
@@ -4830,12 +5012,12 @@
     "peticiones": 0
    },
    "portales": {
-    "segundos": 7.1,
+    "segundos": 7.3,
     "bytes": 906607,
     "peticiones": 6
    },
    "placsp": {
-    "segundos": 1.98,
+    "segundos": 0.96,
     "bytes": 0,
     "peticiones": 1
    }
