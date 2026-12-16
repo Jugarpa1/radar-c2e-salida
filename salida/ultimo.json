@@ -1,15 +1,12 @@
 {
- "generado": "2026-12-16T11:34:25+00:00",
+ "generado": "2026-12-16T12:49:41+00:00",
  "ejecucion": {
   "estado": "incompleta",
-  "inicio": "2026-12-16T11:31:50+00:00",
+  "inicio": "2026-12-16T12:49:27+00:00",
   "fuentes_no_completadas": [
-   "bdns",
    "placsp"
   ],
-  "fuentes_caidas": [
-   "bdns"
-  ],
+  "fuentes_caidas": [],
   "fuentes_degradadas": [
    "placsp"
   ],
@@ -23,7 +20,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 180,
     "anuncios": 17,
-    "segundos": 1.33,
+    "segundos": 0.82,
     "peticiones": 1,
     "bytes": 227809,
     "detenida": true,
@@ -37,7 +34,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 300,
     "anuncios": 57,
-    "segundos": 8.24,
+    "segundos": 6.97,
     "peticiones": 6,
     "bytes": 717606,
     "detenida": true,
@@ -46,19 +43,18 @@
     "registros_brutos": 61
    },
    "bdns": {
-    "estado": "fallo",
+    "estado": "ok",
     "desde": "2026-12-16",
     "hasta": "2026-12-16",
     "plazo_s": 300,
     "anuncios": 0,
-    "segundos": 138.7,
-    "peticiones": 0,
-    "bytes": 0,
+    "segundos": 1.1,
+    "peticiones": 2,
+    "bytes": 7076,
     "detenida": true,
-    "salud": "fallida",
-    "motivo_salud": "BDNS inaccesible: GET https://www.pap.hacienda.gob.es/bdnstrans/api/convocatorias/busqueda falló tras 3 intentos: HTTPSConnectionPool(host='www.pap.hacienda.gob.es', port=443): Max retries exceeded with url: /bdnstrans/api/convocatorias/busqueda?vpd=GE&page=0&pageSize=200&fechaDesde=16%2F12%2F2026&fechaHasta=16%2F12%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pap.hacienda.gob.es', port=443) at 0x7b41e84f6480>, 'Connection to www.pap.hacienda.gob.es timed out. (connect timeout=20)'))",
-    "registros_brutos": 0,
-    "error": "BDNS inaccesible: GET https://www.pap.hacienda.gob.es/bdnstrans/api/convocatorias/busqueda falló tras 3 intentos: HTTPSConnectionPool(host='www.pap.hacienda.gob.es', port=443): Max retries exceeded with url: /bdnstrans/api/convocatorias/busqueda?vpd=GE&page=0&pageSize=200&fechaDesde=16%2F12%2F2026&fechaHasta=16%2F12%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pap.hacienda.gob.es', port=443) at 0x7b41e84f6480>, 'Connection to www.pap.hacienda.gob.es timed out. (connect timeout=20)'))"
+    "salud": "operativa",
+    "motivo_salud": "",
+    "registros_brutos": 7
    },
    "buzon": {
     "estado": "omitida",
@@ -74,7 +70,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 180,
     "anuncios": 75,
-    "segundos": 3.1,
+    "segundos": 2.32,
     "peticiones": 2,
     "bytes": 575801,
     "detenida": true,
@@ -88,7 +84,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 3600,
     "anuncios": 0,
-    "segundos": 1.73,
+    "segundos": 1.62,
     "peticiones": 1,
     "bytes": 0,
     "detenida": true,
@@ -109,7 +105,7 @@
    "cubierto_hasta": null,
    "bytes": 227809,
    "peticiones": 1,
-   "segundos": 1.33,
+   "segundos": 0.82,
    "registros_brutos": 17,
    "registros_en_ventana": 17
   },
@@ -121,20 +117,20 @@
    "cubierto_hasta": null,
    "bytes": 717606,
    "peticiones": 6,
-   "segundos": 8.24,
+   "segundos": 6.97,
    "registros_brutos": 61,
    "registros_en_ventana": 57
   },
   "bdns": {
-   "estado": "fallida",
-   "motivo": "BDNS inaccesible: GET https://www.pap.hacienda.gob.es/bdnstrans/api/convocatorias/busqueda falló tras 3 intentos: HTTPSConnectionPool(host='www.pap.hacienda.gob.es', port=443): Max retries exceeded with url: /bdnstrans/api/convocatorias/busqueda?vpd=GE&page=0&pageSize=200&fechaDesde=16%2F12%2F2026&fechaHasta=16%2F12%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pap.hacienda.gob.es', port=443) at 0x7b41e84f6480>, 'Connection to www.pap.hacienda.gob.es timed out. (connect timeout=20)'))",
+   "estado": "operativa",
+   "motivo": "",
    "ultima_ejecucion": "2026-12-16",
    "ultima_con_resultados": "2026-12-16",
    "cubierto_hasta": null,
-   "bytes": 0,
-   "peticiones": 0,
-   "segundos": 138.7,
-   "registros_brutos": 0,
+   "bytes": 7076,
+   "peticiones": 2,
+   "segundos": 1.1,
+   "registros_brutos": 7,
    "registros_en_ventana": 0
   },
   "buzon": {
@@ -149,7 +145,7 @@
    "cubierto_hasta": null,
    "bytes": 575801,
    "peticiones": 2,
-   "segundos": 3.1,
+   "segundos": 2.32,
    "registros_brutos": 75,
    "registros_en_ventana": 75
   },
@@ -161,7 +157,7 @@
    "cubierto_hasta": "2026-12-14",
    "bytes": 0,
    "peticiones": 1,
-   "segundos": 1.73,
+   "segundos": 1.62,
    "registros_brutos": 0,
    "registros_en_ventana": 0
   }
@@ -169,7 +165,7 @@
  "metricas": {
   "boe": {
    "estado": "ok",
-   "segundos": 1.33,
+   "segundos": 0.82,
    "peticiones": 1,
    "bytes": 227809,
    "anuncios": 17,
@@ -177,17 +173,17 @@
   },
   "ted": {
    "estado": "ok",
-   "segundos": 8.24,
+   "segundos": 6.97,
    "peticiones": 6,
    "bytes": 717606,
    "anuncios": 57,
    "detenida": true
   },
   "bdns": {
-   "estado": "fallo",
-   "segundos": 138.7,
-   "peticiones": 0,
-   "bytes": 0,
+   "estado": "ok",
+   "segundos": 1.1,
+   "peticiones": 2,
+   "bytes": 7076,
    "anuncios": 0,
    "detenida": true
   },
@@ -201,7 +197,7 @@
   },
   "portales": {
    "estado": "ok",
-   "segundos": 3.1,
+   "segundos": 2.32,
    "peticiones": 2,
    "bytes": 575801,
    "anuncios": 75,
@@ -209,7 +205,7 @@
   },
   "placsp": {
    "estado": "ok",
-   "segundos": 1.73,
+   "segundos": 1.62,
    "peticiones": 1,
    "bytes": 0,
    "anuncios": 0,
@@ -256,20 +252,14 @@
   "candidatos": 25,
   "ayudas": 0,
   "oportunidades_abiertas": 2,
-  "nuevos": 23,
-  "ya_enviados": 2,
+  "nuevos": 0,
+  "ya_enviados": 25,
   "pendientes_entrega": 84,
   "descartados": 124,
   "avisos_buzon": 0
  },
  "buzon_configurado": false,
  "incidencias": [
-  {
-   "fuente": "bdns",
-   "error": "BDNS inaccesible: GET https://www.pap.hacienda.gob.es/bdnstrans/api/convocatorias/busqueda falló tras 3 intentos: HTTPSConnectionPool(host='www.pap.hacienda.gob.es', port=443): Max retries exceeded with url: /bdnstrans/api/convocatorias/busqueda?vpd=GE&page=0&pageSize=200&fechaDesde=16%2F12%2F2026&fechaHasta=16%2F12%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pap.hacienda.gob.es', port=443) at 0x7b41e84f6480>, 'Connection to www.pap.hacienda.gob.es timed out. (connect timeout=20)'))",
-   "estado": "fallo",
-   "pendiente_desde": "2026-12-16"
-  },
   {
    "fuente": "placsp",
    "error": "degradada: la fuente no trae datos posteriores al 2026-12-14 (recurso sin cambios desde la última lectura): faltan 1 días laborables (2026-12-15); se leerán cuando publique",
@@ -282,879 +272,7 @@
   }
  ],
  "avisos": [],
- "candidatos": [
-  {
-   "id": "iter:IO/25/OT/10032813/SPA",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-08-04",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract for Prototypes of Pilot Valve Fire Protection Boxes",
-   "objeto": "The scope of this supply is two fully assembled fire protection boxes for the pneumatic pilot valves boxes with design justification and manufacturing drawings. After manufacturing, the supplier shall also perform the qualification for fire and seismic including the documentation. The quality class is QC-1.",
-   "expediente": "IO/25/OT/10032813/SPA",
-   "importe": "rango ITER A",
-   "fecha_limite": "2025-08-18",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The scope of this supply is two fully assembled fire protection boxes for the pneumatic pilot valves boxes with design justification and manufacturing drawings. After manufacturing, the supplier shall also perform the qualification for fire and seismic including the documentation. The quality class is QC-1.",
-    "fechas": {
-     "PIN Issue Date": "2025-08-04",
-     "PIN Deadline Date": "2025-08-18"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1455/annex%20i%20expression%20of%20interest%20-%20prototypes%20of%20pilot%20valve%20fire%20protection%20boxes.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1455/annex%20ii%20-%20tech%20spec%20eck2bh%20v1.1.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1455/prior%20information%20notice%20-%2010032813%20prototypes%20of%20pilot%20valve%20fire%20protection%20boxes.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: prototype, prototype",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2025-08-18"
-  },
-  {
-   "id": "iter:IO/26/OT/10034822/AJI",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-04-14",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Service Contract for Nuclear Safety Qualification Test of Diagnostic Windows.",
-   "objeto": "The work scope is to carry out tests required to qualify the sealing components of the primary vacuum windows (PVW). The qualification will include the following tests: • Chemical aging • Thermal cycling • Vibration testing • Thermal testing for fire load • Pressure testing for internal explosion • Impact testing for load drop • Free drop testing for vibration at high frequencies • Helium leak testing",
-   "expediente": "IO/26/OT/10034822/AJI",
-   "importe": "rango ITER B",
-   "fecha_limite": "2026-04-24",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The work scope is to carry out tests required to qualify the sealing components of the primary vacuum windows (PVW). The qualification will include the following tests: • Chemical aging • Thermal cycling • Vibration testing • Thermal testing for fire load • Pressure testing for internal explosion • Impact testing for load drop • Free drop testing for vibration at high frequencies • Helium leak testing",
-    "fechas": {
-     "PIN Issue Date": "2026-04-14",
-     "PIN Deadline Date": "2026-04-24"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1505/annex%20i%20eoi%20form%2010034822.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1505/annex%20ii%20nuclear_safety_qualific.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1505/prior%20indicative%20notice%20-%2010034822.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-04-24"
-  },
-  {
-   "id": "iter:IO/26/OT/10034921/PDT",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-04-30",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract for Baking Heater of Integrated Blanket, Edge Localized Mode/Vertical Stability, and Divertor (IBED) Primary Heat Transfer System (PHTS)",
-   "objeto": "The purpose of the Services described in this Specification is to provide the design, fabrication, inspection, examination, testing, preparation for delivery and shipment of an electrical heater for the Tokamak Cooling Water System.",
-   "expediente": "IO/26/OT/10034921/PDT",
-   "importe": "rango ITER B",
-   "fecha_limite": "2026-05-18",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The purpose of the Services described in this Specification is to provide the design, fabrication, inspection, examination, testing, preparation for delivery and shipment of an electrical heater for the Tokamak Cooling Water System.",
-    "fechas": {
-     "PIN Issue Date": "2026-04-30",
-     "PIN Deadline Date": "2026-05-18"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1509/annex%20i%20expression%20of%20interest%20-ibed%20phts%20heater.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1509/annex%20ii%20tech_spec_for_ibed_phts_heater_fcfdj5_v2_1.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1509/prior%20information%20notice_ibed%20phts%20baking%20heater.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-05-18"
-  },
-  {
-   "id": "iter:IO/26/OT/70001498/VML",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-06-11",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Management & Maintenance of the IO's Temporary Low Voltage Electrical Network",
-   "objeto": "he contract shall be for the management of the IO's temporary Low Voltage electrical network, the modification and adaptation of the temporary electrical network and for providing interventions for fault finding, repairing and maintaining the temporary electrical network fully operational during 24 hours of each day, together with providing electrical advise and support to the ITER clients that are installed or working in the Tokamak Pit area.",
-   "expediente": "IO/26/OT/70001498/VML",
-   "importe": "rango ITER D",
-   "fecha_limite": "2026-06-26",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "he contract shall be for the management of the IO's temporary Low Voltage electrical network, the modification and adaptation of the temporary electrical network and for providing interventions for fault finding, repairing and maintaining the temporary electrical network fully operational during 24 hours of each day, together with providing electrical advise and support to the ITER clients that are installed or working in the Tokamak Pit area.",
-    "fechas": {
-     "PIN Issue Date": "2026-06-11",
-     "PIN Deadline Date": "2026-06-26"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1516/annex%20i%20-%20pin-expression%20of%20interest_form_70001498.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1516/prior%20information%20notice%20-%2070001498%20-%20lv%20electrical.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1516/technical_summary_for_the_management_ery9v3_v1_2.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-06-26"
-  },
-  {
-   "id": "iter:IO/26/OT/10035495/JGO",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-09-01",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Development, Manufacture, Qualification and Supply of the ITER Vacuum Vessel Pressure Suppression System Bleed Valve Assembly",
-   "objeto": "The present tender process is aiming to set up a Supply Contract for Development, Manufacture, Qualification and Supply of the ITER Vacuum Vessel Pressure Suppression System Bleed Valve Assembly. The Contractor shall perform the following activities: - Develop the detailed design; - Perform structural integrity analyses and seismic assessments of components not already fully designed; - Manufacture of the components; - Design and manufacture two bellows Assembly Clamps; - Design and manufacture auxiliary systems (SVS line, electrical connectors, air supply line, cable and cable trays); - Perfo",
-   "expediente": "IO/26/OT/10035495/JGO",
-   "importe": "rango ITER B",
-   "fecha_limite": "2026-09-15",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The present tender process is aiming to set up a Supply Contract for Development, Manufacture, Qualification and Supply of the ITER Vacuum Vessel Pressure Suppression System Bleed Valve Assembly. The Contractor shall perform the following activities: - Develop the detailed design; - Perform structural integrity analyses and seismic assessments of components not already fully designed; - Manufacture of the components; - Design and manufacture two bellows Assembly Clamps; - Design and manufacture auxiliary systems (SVS line, electrical connectors, air supply line, cable and cable trays); - Perform testing and qualification activities; - Packaging and delivering the components; - Pre-assembly at IO Site.",
-    "fechas": {
-     "PIN Issue Date": "2026-09-01",
-     "PIN Deadline Date": "2026-09-15"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1533/annex%20i%20expression%20of%20interest_vvpss%20bleed%20valve%20assembly.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1533/annex%20ii%20technical_specification_for_the_developm_9slymr_v1_6.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1533/prior%20information%20notice_vvpss%20bleed%20valve%20assembly.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-09-15"
-  },
-  {
-   "id": "iter:IO/26/OT/10035546/GRD",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-09-03",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "In-Vessel Coils, Blanket and Divertor (ICBD) Systems Installation",
-   "objeto": "The scope of Works covers the installation of components within the ITER Vacuum Vessel and in adjacent areas. The principal systems and components to be installed include: • In-Vessel Coils system components: VS Coils, ELM Coils, Feedthroughs, Insulating Breaks, Feeders etc • Blanket system components: Blanket manifolds, Connectors, Shield Blocks, Temporary First-Wall Panels • Divertor system components: Divertor Cassettes, Divertor Rails",
-   "expediente": "IO/26/OT/10035546/GRD",
-   "importe": "rango ITER E",
-   "fecha_limite": "2026-09-16",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The scope of Works covers the installation of components within the ITER Vacuum Vessel and in adjacent areas. The principal systems and components to be installed include: • In-Vessel Coils system components: VS Coils, ELM Coils, Feedthroughs, Insulating Breaks, Feeders etc • Blanket system components: Blanket manifolds, Connectors, Shield Blocks, Temporary First-Wall Panels • Divertor system components: Divertor Cassettes, Divertor Rails",
-    "fechas": {
-     "PIN Issue Date": "2026-09-03",
-     "PIN Deadline Date": "2026-09-16"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1534/1-35546_icbd-installation_pin_annexii-eoi_v1.1.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1534/1-35546_icbd-installation_pin_annexi-ts.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1534/1-35546_icbd-installation_pin_v1.1.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-09-16"
-  },
-  {
-   "id": "iter:IO/26/OT/70001544/LLU",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-09-16",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Tokamak Systems Monitor Implementation",
-   "objeto": "This tender is purposed to establish a Framework Contract for Tokamak System Monitoring System implementation phase, covering manufacturing readiness review, manufacturing, CODAC integration, factory acceptance test, site acceptance test and commissioning.",
-   "expediente": "IO/26/OT/70001544/LLU",
-   "importe": "rango ITER C",
-   "fecha_limite": "2026-09-26",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "This tender is purposed to establish a Framework Contract for Tokamak System Monitoring System implementation phase, covering manufacturing readiness review, manufacturing, CODAC integration, factory acceptance test, site acceptance test and commissioning.",
-    "fechas": {
-     "PIN Issue Date": "2026-09-16",
-     "PIN Deadline Date": "2026-09-26"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1537/annex%20i%20technical_specification_of_the_fwc_for_t_g98ete_v1_1.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1537/annex%20ii%20expression%20of%20interest%20form%20ot%2070001544.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1537/prior%20information%20notice%20on%20ot%2070001544.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-09-26"
-  },
-  {
-   "id": "iter:IO/26/OT/10035629/JGO",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-09-23",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Canned Motor Pumps of Chemical and Volume Control System (CVBD) and Vacuum Vessel Primary Heat Transfer System (VV PHTS)",
-   "objeto": "The scope of work for this Supply Contract includes complete design, qualification, manufacturing, inspection, testing, performance, painting, packing, loading, safe delivery to ITER of the canned motor pumps supplied for the following ITER systems: • Chemical and Volume Control System for IBED PHTS (CVBD); • Vacuum Vessel Primary Heat Transfer System (VV PHTS). The contract covers a total of six (6) canned motor pumps installed in these systems.",
-   "expediente": "IO/26/OT/10035629/JGO",
-   "importe": "rango ITER D",
-   "fecha_limite": "2026-10-09",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The scope of work for this Supply Contract includes complete design, qualification, manufacturing, inspection, testing, performance, painting, packing, loading, safe delivery to ITER of the canned motor pumps supplied for the following ITER systems: • Chemical and Volume Control System for IBED PHTS (CVBD); • Vacuum Vessel Primary Heat Transfer System (VV PHTS). The contract covers a total of six (6) canned motor pumps installed in these systems.",
-    "fechas": {
-     "PIN Issue Date": "2026-09-23",
-     "PIN Deadline Date": "2026-10-09"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1538/annex%20i%20expression%20of%20interest_cvbd%20and%20vvphts%20canned%20moter%20pumps.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1538/annex%20ii%20technical_specification_for_cvbd_chargin_g2r52f_v1_3.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1538/annex%20ii%20technical_summary_for_cvbd_and_vv_phts_c_fxhr9c_v1_0.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1538/prior%20information%20notice_cvbd%20and%20vvphts%20canned%20moter%20pumps.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-10-09"
-  },
-  {
-   "id": "iter:IO/26/OT/10035760/JGO",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-10-12",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract ITER Disruption Mitigation System Vacuum System Components",
-   "objeto": "The supply covers the following items: • Manufacturing of the different vacuum flanges in the requested quantities from 316L(N)-IG • Manufacturing of the different bellows liners for the vacuum extensions in the requested quantities from 316L(N)-IG • Manufacturing of different injector parts in the requested quantities from 316L(N)-IG • Manufacturing of the vacuum system sub-assemblies in the requested quantities from 316L(N)-IG • Supply of the 316L(N)-IG tubes in the requested quantities and dimensions • Organization of quality at works • Elaboration of all procedures required for the manufac",
-   "expediente": "IO/26/OT/10035760/JGO",
-   "importe": "rango ITER B",
-   "fecha_limite": "2026-10-23",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The supply covers the following items: • Manufacturing of the different vacuum flanges in the requested quantities from 316L(N)-IG • Manufacturing of the different bellows liners for the vacuum extensions in the requested quantities from 316L(N)-IG • Manufacturing of different injector parts in the requested quantities from 316L(N)-IG • Manufacturing of the vacuum system sub-assemblies in the requested quantities from 316L(N)-IG • Supply of the 316L(N)-IG tubes in the requested quantities and dimensions • Organization of quality at works • Elaboration of all procedures required for the manufacturing, inspection (including analyses), cleanliness, packaging, storage and delivery • Time schedules and documentation",
-    "fechas": {
-     "PIN Issue Date": "2026-10-12",
-     "PIN Deadline Date": "2026-10-23"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1540/annex%20i%20expression%20of%20interest_dms%20vacuum%20components.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1540/annex%20ii%20technical_specification_for_the_supply_o_glwhum_v1_3.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1540/drawings_and%20_step_files.zip",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1540/prior%20information%20notice_dms%20vacuum%20components.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-10-23"
-  },
-  {
-   "id": "iter:IO/26/OT/10035754/JPK",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-10-14",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Manufacture and Testing of a pre-matching unit for the Ion Cyclotron Heating and Current Drive Quarter Antenna Prototype",
-   "objeto": "The purpose of this Contract is the manufacture and testing of a pre-matching unit for the Ion Cyclotron Heating and Current Drive Quarter Antenna Prototype.",
-   "expediente": "IO/26/OT/10035754/JPK",
-   "importe": "rango ITER A",
-   "fecha_limite": "2026-11-04",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The purpose of this Contract is the manufacture and testing of a pre-matching unit for the Ion Cyclotron Heating and Current Drive Quarter Antenna Prototype.",
-    "fechas": {
-     "PIN Issue Date": "2026-10-14",
-     "PIN Deadline Date": "2026-11-04"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1541/annex%20i_pin_expression%20of%20interest_ot-10035754.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1541/final_pin_prior%20information%20notice_ot-10035754_jpk%20rev1.0.pdf",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1541/pre-matching_unit_manufacturing_technica_fqhwnp_v1_2.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: prototype, prototype",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-11-04"
-  },
-  {
-   "id": "iter:IO/26/OT/70001584/EBT",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-12-03",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Scaffolding Services",
-   "objeto": "The purpose of the framework contract is to provide comprehensive scaffolding services to support the construction and installation activities at the ITER site, particularly within the Tokamak Complex (Buildings 11, 13, 14, 15 and 74).",
-   "expediente": "IO/26/OT/70001584/EBT",
-   "importe": "rango ITER E",
-   "fecha_limite": "2026-12-14",
-   "fecha_limite_confirmada": true,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Open Tender",
-   "texto": {
-    "objeto": "The purpose of the framework contract is to provide comprehensive scaffolding services to support the construction and installation activities at the ITER site, particularly within the Tokamak Complex (Buildings 11, 13, 14, 15 and 74).",
-    "fechas": {
-     "PIN Issue Date": "2026-12-03",
-     "PIN Deadline Date": "2026-12-14"
-    },
-    "documentos": [
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1544/annex%20i_expression%20of%20interest_form_70001584.docx",
-     "https://www.iter.org/sites/default/files/tenders/Attachments/1544/prior%20information%20notice%20scaffolding%20services.pdf"
-    ]
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "plazo_cerrado",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "plazo vencido el 2026-12-14"
-  },
-  {
-   "id": "iter:IO/26/OT/10035181/JGO",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-06-22",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract Liquid and Gaseous Helium for ITER",
-   "objeto": "The present tender process is aiming to set up a Supply Contract for Liquid and Gaseous Helium for ITER. The scope of work includes: 1. Liquid Helium delivered in cryogenic trailers; 2. Gaseous helium in high pressure tube trailers. The purity shall be minimum grade 4.5. For more details, please refer to Annex II: Technical Specification VXLRNX_v3_1.",
-   "expediente": "IO/26/OT/10035181/JGO",
-   "importe": "rango ITER D",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The present tender process is aiming to set up a Supply Contract for Liquid and Gaseous Helium for ITER. The scope of work includes: 1. Liquid Helium delivered in cryogenic trailers; 2. Gaseous helium in high pressure tube trailers. The purity shall be minimum grade 4.5. For more details, please refer to Annex II: Technical Specification VXLRNX_v3_1.",
-    "fechas": {
-     "PIN Issue Date": "2026-06-22",
-     "PIN Deadline Date": "2026-07-24",
-     "Awarded Date": "2026-11-16",
-     "Signature Date": "2026-12-14"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: cryogenic",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/26/OT/10034847/JPK",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-04-15",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Tokamak Complex Detritiation System Central Processing Plant (TC-DS CPP) Detailed Design Assessment",
-   "objeto": "The present tender process aims to establish a Service Contract regarding 'Tokamak Complex Detritiation System Central Processing Plant (TC-DS CPP) Detailed Design Assessment'",
-   "expediente": "IO/26/OT/10034847/JPK",
-   "importe": "rango ITER B",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The present tender process aims to establish a Service Contract regarding 'Tokamak Complex Detritiation System Central Processing Plant (TC-DS CPP) Detailed Design Assessment'",
-    "fechas": {
-     "PIN Issue Date": "2026-04-15",
-     "PIN Deadline Date": "2026-04-30",
-     "Awarded Date": "2026-09-30",
-     "Signature Date": "2026-11-09"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/26/OT/10034713/AJI",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-03-26",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Manufacturing and Assembly of the Primary Vacuum Windows",
-   "objeto": "The work scope is to manufacture the Primary Vacuum Windows. The work will include the following main activities: Procurement of raw materials of metallic parts and COTS parts, Machining and welding of metallic parts, Cleaning of the parts Assembly of windows, including the free-issued items provided by IO Factory acceptance.",
-   "expediente": "IO/26/OT/10034713/AJI",
-   "importe": "rango ITER C",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The work scope is to manufacture the Primary Vacuum Windows. The work will include the following main activities: Procurement of raw materials of metallic parts and COTS parts, Machining and welding of metallic parts, Cleaning of the parts Assembly of windows, including the free-issued items provided by IO Factory acceptance.",
-    "fechas": {
-     "PIN Issue Date": "2026-03-26",
-     "PIN Deadline Date": "2026-04-14",
-     "Awarded Date": "2026-07-06",
-     "Signature Date": "2026-07-20"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/26/OT/10033393/JPK",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-03-19",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Procurement of the Heating Neutral Beam 1 (HNB1) and Heating Neutral Beam 2 (HNB2) Vacuum Vessel Pressure Suppression System (VVPSS) Components (B)",
-   "objeto": "The present tender process aims to establish a Service and Supply Contract related to the Procurement of the Heating Neutral Beam 1 (HNB1) and Heating Neutral Beam 1 (HNB2) Vacuum Vessel Pressure Suppression System (VVPSS) Components. Only Phase 8 is left as an option; the rest (from 0 to 7) are all considered firm fixed scope. The scope and purpose of this contract has 9 distinct Phases: - Phase 0: Project management and Quality - Phase 1: Engineering - Phase 2: Qualifications and factory preparation - Phase 3: Material Procurement - Phase 4: Manufacturing and Tests during manufacturing - Pha",
-   "expediente": "IO/26/OT/10033393/JPK",
-   "importe": "rango ITER D",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The present tender process aims to establish a Service and Supply Contract related to the Procurement of the Heating Neutral Beam 1 (HNB1) and Heating Neutral Beam 1 (HNB2) Vacuum Vessel Pressure Suppression System (VVPSS) Components. Only Phase 8 is left as an option; the rest (from 0 to 7) are all considered firm fixed scope. The scope and purpose of this contract has 9 distinct Phases: - Phase 0: Project management and Quality - Phase 1: Engineering - Phase 2: Qualifications and factory preparation - Phase 3: Material Procurement - Phase 4: Manufacturing and Tests during manufacturing - Phase 5: Factory Acceptance Test (FAT) - Phase 6: Packing, Transport and Delivery - Phase 7: Site Acceptance Test (SAT) - Phase 8 (option): Welding of the Drift Duct (DD) to the VVPSS Box",
-    "fechas": {
-     "PIN Issue Date": "2026-03-19",
-     "PIN Deadline Date": "2026-03-31",
-     "Awarded Date": "2026-07-20",
-     "Signature Date": "2026-09-28"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/26/OT/10034440/SCD",
-   "fuente": "ITER",
-   "fecha_publicacion": "2026-02-12",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Procurement of the specimens for the Vacuum Vessel In-service Inspection Corrosion Monitoring Chambers",
-   "objeto": "The scope of this tender is the Procurement of the specimens for the Vacuum Vessel In-service Inspection Corrosion Monitoring Chambers.",
-   "expediente": "IO/26/OT/10034440/SCD",
-   "importe": "rango ITER B",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The scope of this tender is the Procurement of the specimens for the Vacuum Vessel In-service Inspection Corrosion Monitoring Chambers.",
-    "fechas": {
-     "PIN Issue Date": "2026-02-12",
-     "PIN Deadline Date": "2026-03-10",
-     "Awarded Date": "2026-08-24",
-     "Signature Date": "2026-09-22"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/25/OT/10033473/YMA",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-10-13",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Design, Manufacturing and Qualification of Vacuum Vessel Pressure Suppression Exhaust Filters",
-   "objeto": "The purpose of this supply contract is the design, manufacturing and delivery of the Hydrogen Mitigation System (HMS) Exhaust Filter for the Vacuum Vessel Pressure Suppression System.",
-   "expediente": "IO/25/OT/10033473/YMA",
-   "importe": "rango ITER A",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The purpose of this supply contract is the design, manufacturing and delivery of the Hydrogen Mitigation System (HMS) Exhaust Filter for the Vacuum Vessel Pressure Suppression System.",
-    "fechas": {
-     "PIN Issue Date": "2025-10-13",
-     "PIN Deadline Date": "2025-11-04",
-     "Awarded Date": "2026-03-30",
-     "Signature Date": "2026-04-16"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/25/OT/10033007/VML",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-08-27",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract Design, Manufacturing and Qualification of VVPSS Gas Heaters",
-   "objeto": "The scope of this procurement is for the design, fabrication, inspection, testing and qualification of the gas heaters procured for the ITER Vacuum Vessel Pressure Suppression System (VVPSS). The scope covers all activities necessary to ensure the delivery of fully compliant and qualified VVPSS heaters, meeting the project's structural, functional, and regulatory requirements.",
-   "expediente": "IO/25/OT/10033007/VML",
-   "importe": "rango ITER B",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The scope of this procurement is for the design, fabrication, inspection, testing and qualification of the gas heaters procured for the ITER Vacuum Vessel Pressure Suppression System (VVPSS). The scope covers all activities necessary to ensure the delivery of fully compliant and qualified VVPSS heaters, meeting the project's structural, functional, and regulatory requirements.",
-    "fechas": {
-     "PIN Issue Date": "2025-08-27",
-     "PIN Deadline Date": "2025-09-12",
-     "Awarded Date": "2025-12-05",
-     "Signature Date": "2025-12-22"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/25/OT/10033034/JGO",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-08-22",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Supply Contract Manufacturing and Factory Test of the ITER Disruption Mitigation System Cold Cell Assemblies",
-   "objeto": "The contract will have 2 distinct phases: 1) The contract will include a BASELINE firm fixed scope the manufacturing of a pilot batch of 6 electroformed CCs and 2 CCA prototypes as baseline scope, according to the requirements specified in ITER_D_CSCLDS Manufacturing and factory test of the ITER DMS electroformed Cold Cells (CCs) and Cold Cell Assemblies (CCAs) prototypes, according to ITER final design, which is an integral part of this contract technical specification. 2) In the event of successful manufacturing by the contractor and satisfactory performance test of the prototypes undertaken",
-   "expediente": "IO/25/OT/10033034/JGO",
-   "importe": "rango ITER D",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The contract will have 2 distinct phases: 1) The contract will include a BASELINE firm fixed scope the manufacturing of a pilot batch of 6 electroformed CCs and 2 CCA prototypes as baseline scope, according to the requirements specified in ITER_D_CSCLDS Manufacturing and factory test of the ITER DMS electroformed Cold Cells (CCs) and Cold Cell Assemblies (CCAs) prototypes, according to ITER final design, which is an integral part of this contract technical specification. 2) In the event of successful manufacturing by the contractor and satisfactory performance test of the prototypes undertaken by the IO, the IO will release the OPTIONAL series manufacturing of about 30 CCA units, according to the same or an amended technical specification ITER_D_CSCLDS (exact quantity will be specified at OPTION release).",
-    "fechas": {
-     "PIN Issue Date": "2025-08-22",
-     "PIN Deadline Date": "2025-09-12",
-     "Awarded Date": "2026-02-02",
-     "Signature Date": "2026-02-27"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: prototype, prototype",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/25/OT/10029450/ERA",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-07-02",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Thermal Contact Conductance (TCC) in Vacuum",
-   "objeto": "The thermal loading of the Blanket system is mainly due to plasma surface heating (radiation & convection) and volumetric neutron heating. A pressurized water circuit flowing through the main components (First Wall and Shield Blocks) allows cooling down the system. But some elements (pads, bolts, etc.) imbedded in the system are only cooled by thermal contact (and radiation) to the main water-cooled components, this conduction needs to be quantified accurately according to blanket operational conditions. The present tender process is aiming to set up a Service Contract for the accurately measu",
-   "expediente": "IO/25/OT/10029450/ERA",
-   "importe": "rango ITER A",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The thermal loading of the Blanket system is mainly due to plasma surface heating (radiation & convection) and volumetric neutron heating. A pressurized water circuit flowing through the main components (First Wall and Shield Blocks) allows cooling down the system. But some elements (pads, bolts, etc.) imbedded in the system are only cooled by thermal contact (and radiation) to the main water-cooled components, this conduction needs to be quantified accurately according to blanket operational conditions. The present tender process is aiming to set up a Service Contract for the accurately measuring of the TCC for different material coated and not coated with the EIC (Electrical Insulating Coating) and threads used in the Blanket in vacuum conditions.",
-    "fechas": {
-     "PIN Issue Date": "2025-07-02",
-     "PIN Deadline Date": "2025-07-16",
-     "Awarded Date": "2026-02-10",
-     "Signature Date": "2026-03-11"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter:IO/24/OT/10030675/NRE",
-   "fuente": "ITER",
-   "fecha_publicacion": "2025-02-13",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Procurement of components for In-Service Inspection System WP2.2 of the ITER Vacuum Vessel",
-   "objeto": "The scope of this tender is the Procurement of components for In-Service Inspection System WP2.2 of the ITER Vacuum Vessel.",
-   "expediente": "IO/24/OT/10030675/NRE",
-   "importe": "rango ITER B",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "adjudicacion",
-   "tipo_anuncio": "Awarded",
-   "texto": {
-    "objeto": "The scope of this tender is the Procurement of components for In-Service Inspection System WP2.2 of the ITER Vacuum Vessel.",
-    "fechas": {
-     "PIN Issue Date": "2025-02-13",
-     "PIN Deadline Date": "2025-04-14",
-     "Awarded Date": "2025-11-28",
-     "Signature Date": "2026-01-27"
-    }
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/ot"
-   ],
-   "situacion": "adjudicada",
-   "oportunidad_abierta": false,
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: vacuum",
-    "organismo prioritario: iter"
-   ],
-   "motivo_situacion": "situación dada por la fuente"
-  },
-  {
-   "id": "iter-previsto:890",
-   "fuente": "ITER",
-   "fecha_publicacion": "",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Port Cells rails manufacturing and Supply Contract (GRD)",
-   "objeto": "The purpose of this Contract is to manufacture and supply the port cell rails that will be installed at the port cells in the Tokamak building.",
-   "expediente": "",
-   "importe": "rango ITER E",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Call for Tender previsto Q1 2027",
-   "texto": {
-    "objeto": "The purpose of this Contract is to manufacture and supply the port cell rails that will be installed at the port cells in the Tokamak building."
-   },
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/fc"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "desconocida",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "sin plazo verificable"
-  },
-  {
-   "id": "iter-previsto:1397",
-   "fuente": "ITER",
-   "fecha_publicacion": "",
-   "ambito": "internacional",
-   "organismo": "ITER Organization",
-   "titulo": "Tokamak Complex Detritiation System (TC-DS) Fabrication Inspection Services Phase 2 and 3: Tokamak Complex Detritiation System(TC-DS) Core (JPK)",
-   "objeto": "",
-   "expediente": "",
-   "importe": "rango ITER B",
-   "fecha_limite": "",
-   "fecha_limite_confirmada": false,
-   "clase_anuncio": "previo",
-   "tipo_anuncio": "Call for Tender previsto Q3 2027",
-   "texto": {},
-   "cpv": [],
-   "enlaces": [
-    "https://www.iter.org/proc/fc"
-   ],
-   "puntuacion": 5,
-   "rama": "especializada",
-   "motivos": [
-    "entorno extremo: tokamak",
-    "organismo prioritario: iter"
-   ],
-   "situacion": "desconocida",
-   "oportunidad_abierta": false,
-   "motivo_situacion": "sin plazo verificable"
-  }
- ],
+ "candidatos": [],
  "pendientes_entrega": [
   {
    "id": "placsp:24-406",
@@ -1185,7 +303,7 @@
    "motivo_situacion": "plazo vencido el 2025-01-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -1215,7 +333,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -1246,7 +364,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -1276,7 +394,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -1308,7 +426,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -1341,7 +459,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -1372,7 +490,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-11",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -1402,7 +520,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -1435,7 +553,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -1465,7 +583,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-05",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -1496,7 +614,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -1528,13 +646,13 @@
     "convocante de la Comunitat Valenciana",
     "admite empresas"
    ],
-   "salud_fuente": "fallida",
+   "salud_fuente": "operativa",
    "situacion": "abierta",
    "oportunidad_abierta": true,
    "motivo_situacion": "en plazo hasta el 2027-01-13",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1564,7 +682,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1597,7 +715,7 @@
    "motivo_situacion": "plazo 2026-12-20 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1628,7 +746,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1660,7 +778,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1704,7 +822,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -1740,7 +858,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false
   },
   {
@@ -1774,7 +892,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 18,
+   "veces_ofrecida": 19,
    "nuevo_hoy": false
   },
   {
@@ -1805,7 +923,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1853,7 +971,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1883,7 +1001,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1915,7 +1033,7 @@
    "motivo_situacion": "plazo 2027-01-25 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1945,7 +1063,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1976,7 +1094,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -2017,7 +1135,7 @@
    "motivo_situacion": "plazo 2026-12-28 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -2049,7 +1167,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -2083,7 +1201,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -2117,7 +1235,7 @@
    "motivo_situacion": "plazo 2027-01-13 sin verificar en TED",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -2148,7 +1266,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -2182,7 +1300,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -2213,7 +1331,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false
   },
   {
@@ -2245,7 +1363,7 @@
    "motivo_situacion": "plazo 2026-12-16 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false
   },
   {
@@ -2281,7 +1399,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false
   },
   {
@@ -2315,7 +1433,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 11,
+   "veces_ofrecida": 12,
    "nuevo_hoy": false
   },
   {
@@ -2345,7 +1463,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 11,
+   "veces_ofrecida": 12,
    "nuevo_hoy": false
   },
   {
@@ -2377,7 +1495,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -2409,7 +1527,7 @@
    "motivo_situacion": "plazo 2027-01-14 sin verificar en TED",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -2440,7 +1558,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -2474,7 +1592,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 9,
+   "veces_ofrecida": 10,
    "nuevo_hoy": false
   },
   {
@@ -2508,7 +1626,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-03",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 9,
+   "veces_ofrecida": 10,
    "nuevo_hoy": false
   },
   {
@@ -2539,7 +1657,7 @@
    "motivo_situacion": "plazo 2026-12-23 sin verificar en TED",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 9,
+   "veces_ofrecida": 10,
    "nuevo_hoy": false
   },
   {
@@ -2568,7 +1686,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2598,7 +1716,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2631,7 +1749,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2663,7 +1781,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2695,7 +1813,7 @@
    "motivo_situacion": "plazo 2027-01-11 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2725,7 +1843,7 @@
    "motivo_situacion": "plazo 2026-12-22 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2757,7 +1875,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2790,7 +1908,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2821,7 +1939,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2853,13 +1971,13 @@
     "convocante de la Comunitat Valenciana",
     "admite empresas"
    ],
-   "salud_fuente": "fallida",
+   "salud_fuente": "operativa",
    "situacion": "abierta",
    "oportunidad_abierta": true,
    "motivo_situacion": "en plazo hasta el 2026-12-31",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2891,7 +2009,7 @@
    "motivo_situacion": "plazo 2026-12-21 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2923,13 +2041,13 @@
     "ámbito estatal",
     "admite empresas"
    ],
-   "salud_fuente": "fallida",
+   "salud_fuente": "operativa",
    "situacion": "desconocida",
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -2961,13 +2079,13 @@
     "ámbito estatal",
     "admite empresas"
    ],
-   "salud_fuente": "fallida",
+   "salud_fuente": "operativa",
    "situacion": "desconocida",
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -2999,13 +2117,13 @@
     "ámbito estatal",
     "admite empresas"
    ],
-   "salud_fuente": "fallida",
+   "salud_fuente": "operativa",
    "situacion": "desconocida",
    "oportunidad_abierta": false,
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -3034,7 +2152,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -3065,7 +2183,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -3098,8 +2216,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter-previsto:890",
@@ -3133,8 +2251,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/24/OT/10030675/NRE",
@@ -3174,8 +2292,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/25/OT/10029450/ERA",
@@ -3215,8 +2333,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/25/OT/10032813/SPA",
@@ -3259,8 +2377,8 @@
    "motivo_situacion": "plazo vencido el 2025-08-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/25/OT/10033007/VML",
@@ -3300,8 +2418,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/25/OT/10033034/JGO",
@@ -3341,8 +2459,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/25/OT/10033473/YMA",
@@ -3382,8 +2500,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10033393/JPK",
@@ -3423,8 +2541,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10034440/SCD",
@@ -3464,8 +2582,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10034713/AJI",
@@ -3505,8 +2623,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10034822/AJI",
@@ -3549,8 +2667,8 @@
    "motivo_situacion": "plazo vencido el 2026-04-24",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10034847/JPK",
@@ -3590,8 +2708,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10034921/PDT",
@@ -3634,8 +2752,8 @@
    "motivo_situacion": "plazo vencido el 2026-05-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035181/JGO",
@@ -3675,8 +2793,8 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035495/JGO",
@@ -3719,8 +2837,8 @@
    "motivo_situacion": "plazo vencido el 2026-09-15",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035546/GRD",
@@ -3763,8 +2881,8 @@
    "motivo_situacion": "plazo vencido el 2026-09-16",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035629/JGO",
@@ -3808,8 +2926,8 @@
    "motivo_situacion": "plazo vencido el 2026-10-09",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035754/JPK",
@@ -3852,8 +2970,8 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/10035760/JGO",
@@ -3897,8 +3015,8 @@
    "motivo_situacion": "plazo vencido el 2026-10-23",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/70001498/VML",
@@ -3941,8 +3059,8 @@
    "motivo_situacion": "plazo vencido el 2026-06-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/70001544/LLU",
@@ -3985,8 +3103,8 @@
    "motivo_situacion": "plazo vencido el 2026-09-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "iter:IO/26/OT/70001584/EBT",
@@ -4028,8 +3146,8 @@
    "motivo_situacion": "plazo vencido el 2026-12-14",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 1,
-   "nuevo_hoy": true
+   "veces_ofrecida": 2,
+   "nuevo_hoy": false
   },
   {
    "id": "placsp:1657173E",
@@ -4059,7 +3177,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 4,
+   "veces_ofrecida": 5,
    "nuevo_hoy": false
   },
   {
@@ -4125,7 +3243,7 @@
    "motivo_situacion": "en plazo hasta el 2027-02-19",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -4186,7 +3304,7 @@
    "motivo_situacion": "en plazo hasta el 2027-01-28",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   }
  ],
@@ -4232,16 +3350,6 @@
    "situacion": "abierta"
   },
   {
-   "id": "ted:873850-2026",
-   "titulo": "Alemania – Servicios de diseño técnico – GENERALPLANUNG, Gebäude 14.16u, Neubau eines Laborgebäudes",
-   "fuente": "TED",
-   "puntuacion": 2,
-   "motivos": [
-    "CPV núcleo 71320000"
-   ],
-   "situacion": "desconocida"
-  },
-  {
    "id": "ted:871443-2026",
    "titulo": "Alemania – Servicios de ingeniería – Fraunhofer-Gesellschaft 80-00031-2800-E Fachplanung ELT AG 4-5-6 - Rahmenvereinbarung Reg 15_02",
    "fuente": "TED",
@@ -4254,6 +3362,16 @@
   {
    "id": "ted:870927-2026",
    "titulo": "Alemania – Servicios de diseño técnico – Neubau Labor- und Bürogebäude 15.29",
+   "fuente": "TED",
+   "puntuacion": 2,
+   "motivos": [
+    "CPV núcleo 71320000"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "ted:873850-2026",
+   "titulo": "Alemania – Servicios de diseño técnico – GENERALPLANUNG, Gebäude 14.16u, Neubau eines Laborgebäudes",
    "fuente": "TED",
    "puntuacion": 2,
    "motivos": [
@@ -4362,16 +3480,16 @@
    "situacion": "abierta"
   },
   {
-   "id": "ted:870700-2026",
-   "titulo": "España – Servicios de asistencia técnica – SERVICIOS DE ASISTENCIA TECNICA PARA LA REALIZACION DEL PROTOCOLO DE INSPECCION DE VERTIDOS DE AGUAS RESIDUALES Y DE ASPECTOS AMBIENTALES DE LAS INSTALACIONE",
+   "id": "ted:873333-2026",
+   "titulo": "España – Servicios de fotogrametría – Procesado de imágenes aéreas multivista con las ortorrectificación verdadera y generación de escenas 3D fotorrealistas de la zona central de la Comunidad de Madri",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:872810-2026",
-   "titulo": "España – Servicios de asistencia técnica – EXP 24/25 - Contrato de Servicios de Asistencia Técnica para la coordinación general de contratos (LOTE 1) y Redacción de Proyectos del nuevo corredor ferrov",
+   "id": "ted:870700-2026",
+   "titulo": "España – Servicios de asistencia técnica – SERVICIOS DE ASISTENCIA TECNICA PARA LA REALIZACION DEL PROTOCOLO DE INSPECCION DE VERTIDOS DE AGUAS RESIDUALES Y DE ASPECTOS AMBIENTALES DE LAS INSTALACIONE",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4386,20 +3504,20 @@
    "situacion": "adjudicada"
   },
   {
+   "id": "ted:872810-2026",
+   "titulo": "España – Servicios de asistencia técnica – EXP 24/25 - Contrato de Servicios de Asistencia Técnica para la coordinación general de contratos (LOTE 1) y Redacción de Proyectos del nuevo corredor ferrov",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
+  },
+  {
    "id": "ted:873521-2026",
    "titulo": "España – Servicios arqueológicos – Dirección y ejecución de los trabajos de excavación arqueológica en el yacimiento del Pla d'Almatà, en el municipio de Balaguer (2027-2028)",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "abierta"
-  },
-  {
-   "id": "ted:873333-2026",
-   "titulo": "España – Servicios de fotogrametría – Procesado de imágenes aéreas multivista con las ortorrectificación verdadera y generación de escenas 3D fotorrealistas de la zona central de la Comunidad de Madri",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
   },
   {
    "id": "ted:872931-2026",
@@ -4458,16 +3576,16 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:872727-2026",
-   "titulo": "Alemania – Gasoductos – LN2 Supply System (IAF-01.2) - PR1226973-2050-P",
+   "id": "ted:871488-2026",
+   "titulo": "Alemania – Equipamiento médico – 2 (zwei) Linearbeschleuniger Gesamtsysteme für die Strahlentherapie",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:871488-2026",
-   "titulo": "Alemania – Equipamiento médico – 2 (zwei) Linearbeschleuniger Gesamtsysteme für die Strahlentherapie",
+   "id": "ted:872727-2026",
+   "titulo": "Alemania – Gasoductos – LN2 Supply System (IAF-01.2) - PR1226973-2050-P",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4500,14 +3618,6 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:870983-2026",
-   "titulo": "Alemania – Máquinas diversas para usos generales y especiales – FIB & SEM system (HHI-01) - PR1216644-3220-P",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
-  },
-  {
    "id": "ted:870763-2026",
    "titulo": "Alemania – Equipos de radio, televisión, comunicaciones y telecomunicaciones y equipos conexos – RV VoIP-VC 2026",
    "fuente": "TED",
@@ -4516,8 +3626,8 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:872573-2026",
-   "titulo": "Alemania – Servicios hortícolas – Pflege von Außenanlagen und Grauflächen",
+   "id": "ted:870983-2026",
+   "titulo": "Alemania – Máquinas diversas para usos generales y especiales – FIB & SEM system (HHI-01) - PR1216644-3220-P",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4540,22 +3650,6 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:871561-2026",
-   "titulo": "Alemania – Ordenadores portátiles – Business-Notebook Rahmenvereinbarung - PR1248160-9782-I",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "abierta"
-  },
-  {
-   "id": "ted:874654-2026",
-   "titulo": "Bélgica – Servicios de inspección técnica – RO BR2 - ISI 2027-2032",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "abierta"
-  },
-  {
    "id": "ted:874230-2026",
    "titulo": "Alemania – Aparatos de control y prueba – Erweiterung Messfähigkeit (IAF-09.4) - PR1279179-2050-P",
    "fuente": "TED",
@@ -4572,8 +3666,40 @@
    "situacion": "adjudicada"
   },
   {
+   "id": "ted:874654-2026",
+   "titulo": "Bélgica – Servicios de inspección técnica – RO BR2 - ISI 2027-2032",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "abierta"
+  },
+  {
+   "id": "ted:871561-2026",
+   "titulo": "Alemania – Ordenadores portátiles – Business-Notebook Rahmenvereinbarung - PR1248160-9782-I",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "abierta"
+  },
+  {
+   "id": "ted:872573-2026",
+   "titulo": "Alemania – Servicios hortícolas – Pflege von Außenanlagen und Grauflächen",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
+  },
+  {
    "id": "ted:871046-2026",
    "titulo": "Alemania – Paquetes de software de bibliotecas – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
+  },
+  {
+   "id": "ted:871316-2026",
+   "titulo": "Alemania – Analizadores de inmunoensayo – Lieferung, Aufbau, Installation u. Einweisung 1 St. Hochgeschwindigkeits-Spektralzellsortiersystem",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4596,24 +3722,8 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:871316-2026",
-   "titulo": "Alemania – Analizadores de inmunoensayo – Lieferung, Aufbau, Installation u. Einweisung 1 St. Hochgeschwindigkeits-Spektralzellsortiersystem",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
-  },
-  {
    "id": "ted:873044-2026",
    "titulo": "Alemania – Servicios de asesoría e información jurídica – Externer Datenschutzbeauftragter gemäß Art. 37 bis 39 DSGVO",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "abierta"
-  },
-  {
-   "id": "ted:872226-2026",
-   "titulo": "Alemania – Trabajos de paisajismo – Außenanlagen und Freiflächen 70-00231-2530-500 - PR1322190-2530-B",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4628,6 +3738,14 @@
    "situacion": "adjudicada"
   },
   {
+   "id": "ted:873315-2026",
+   "titulo": "Alemania – Máquinas diversas para usos especiales – Wartungsvertrag Elektromikroskope 2027-2030 - PR1212863-2690-W",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
+  },
+  {
    "id": "ted:872878-2026",
    "titulo": "Alemania – Módems – Optical modem system - PR1281750-2660-W",
    "fuente": "TED",
@@ -4636,12 +3754,12 @@
    "situacion": "abierta"
   },
   {
-   "id": "ted:873315-2026",
-   "titulo": "Alemania – Máquinas diversas para usos especiales – Wartungsvertrag Elektromikroskope 2027-2030 - PR1212863-2690-W",
+   "id": "ted:872226-2026",
+   "titulo": "Alemania – Trabajos de paisajismo – Außenanlagen und Freiflächen 70-00231-2530-500 - PR1322190-2530-B",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
-   "situacion": "adjudicada"
+   "situacion": "abierta"
   },
   {
    "id": "ted:873731-2026",
