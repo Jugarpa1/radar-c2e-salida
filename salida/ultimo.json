@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-16T12:49:41+00:00",
+ "generado": "2026-12-16T12:51:15+00:00",
  "ejecucion": {
   "estado": "incompleta",
-  "inicio": "2026-12-16T12:49:27+00:00",
+  "inicio": "2026-12-16T12:50:58+00:00",
   "fuentes_no_completadas": [
    "placsp"
   ],
@@ -20,7 +20,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 180,
     "anuncios": 17,
-    "segundos": 0.82,
+    "segundos": 0.73,
     "peticiones": 1,
     "bytes": 227809,
     "detenida": true,
@@ -34,7 +34,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 300,
     "anuncios": 57,
-    "segundos": 6.97,
+    "segundos": 8.69,
     "peticiones": 6,
     "bytes": 717606,
     "detenida": true,
@@ -48,7 +48,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 300,
     "anuncios": 0,
-    "segundos": 1.1,
+    "segundos": 1.09,
     "peticiones": 2,
     "bytes": 7076,
     "detenida": true,
@@ -69,14 +69,14 @@
     "desde": "2026-12-16",
     "hasta": "2026-12-16",
     "plazo_s": 180,
-    "anuncios": 75,
-    "segundos": 2.32,
-    "peticiones": 2,
-    "bytes": 575801,
+    "anuncios": 80,
+    "segundos": 4.09,
+    "peticiones": 3,
+    "bytes": 658882,
     "detenida": true,
     "salud": "operativa",
     "motivo_salud": "",
-    "registros_brutos": 75
+    "registros_brutos": 80
    },
    "placsp": {
     "estado": "ok",
@@ -84,7 +84,7 @@
     "hasta": "2026-12-16",
     "plazo_s": 3600,
     "anuncios": 0,
-    "segundos": 1.62,
+    "segundos": 1.56,
     "peticiones": 1,
     "bytes": 0,
     "detenida": true,
@@ -105,7 +105,7 @@
    "cubierto_hasta": null,
    "bytes": 227809,
    "peticiones": 1,
-   "segundos": 0.82,
+   "segundos": 0.73,
    "registros_brutos": 17,
    "registros_en_ventana": 17
   },
@@ -117,7 +117,7 @@
    "cubierto_hasta": null,
    "bytes": 717606,
    "peticiones": 6,
-   "segundos": 6.97,
+   "segundos": 8.69,
    "registros_brutos": 61,
    "registros_en_ventana": 57
   },
@@ -129,7 +129,7 @@
    "cubierto_hasta": null,
    "bytes": 7076,
    "peticiones": 2,
-   "segundos": 1.1,
+   "segundos": 1.09,
    "registros_brutos": 7,
    "registros_en_ventana": 0
   },
@@ -143,11 +143,11 @@
    "ultima_ejecucion": "2026-12-16",
    "ultima_con_resultados": "2026-12-16",
    "cubierto_hasta": null,
-   "bytes": 575801,
-   "peticiones": 2,
-   "segundos": 2.32,
-   "registros_brutos": 75,
-   "registros_en_ventana": 75
+   "bytes": 658882,
+   "peticiones": 3,
+   "segundos": 4.09,
+   "registros_brutos": 80,
+   "registros_en_ventana": 80
   },
   "placsp": {
    "estado": "degradada",
@@ -157,7 +157,7 @@
    "cubierto_hasta": "2026-12-14",
    "bytes": 0,
    "peticiones": 1,
-   "segundos": 1.62,
+   "segundos": 1.56,
    "registros_brutos": 0,
    "registros_en_ventana": 0
   }
@@ -165,7 +165,7 @@
  "metricas": {
   "boe": {
    "estado": "ok",
-   "segundos": 0.82,
+   "segundos": 0.73,
    "peticiones": 1,
    "bytes": 227809,
    "anuncios": 17,
@@ -173,7 +173,7 @@
   },
   "ted": {
    "estado": "ok",
-   "segundos": 6.97,
+   "segundos": 8.69,
    "peticiones": 6,
    "bytes": 717606,
    "anuncios": 57,
@@ -181,7 +181,7 @@
   },
   "bdns": {
    "estado": "ok",
-   "segundos": 1.1,
+   "segundos": 1.09,
    "peticiones": 2,
    "bytes": 7076,
    "anuncios": 0,
@@ -197,15 +197,15 @@
   },
   "portales": {
    "estado": "ok",
-   "segundos": 2.32,
-   "peticiones": 2,
-   "bytes": 575801,
-   "anuncios": 75,
+   "segundos": 4.09,
+   "peticiones": 3,
+   "bytes": 658882,
+   "anuncios": 80,
    "detenida": true
   },
   "placsp": {
    "estado": "ok",
-   "segundos": 1.62,
+   "segundos": 1.56,
    "peticiones": 1,
    "bytes": 0,
    "anuncios": 0,
@@ -247,7 +247,7 @@
   }
  ],
  "totales": {
-  "brutos": 149,
+  "brutos": 154,
   "duplicados": 0,
   "candidatos": 25,
   "ayudas": 0,
@@ -255,7 +255,7 @@
   "nuevos": 0,
   "ya_enviados": 25,
   "pendientes_entrega": 84,
-  "descartados": 124,
+  "descartados": 129,
   "avisos_buzon": 0
  },
  "buzon_configurado": false,
@@ -303,7 +303,7 @@
    "motivo_situacion": "plazo vencido el 2025-01-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false
   },
   {
@@ -333,7 +333,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false
   },
   {
@@ -364,7 +364,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-21",
    "primera_deteccion": "2026-11-18",
    "dias_pendiente": 28,
-   "veces_ofrecida": 23,
+   "veces_ofrecida": 24,
    "nuevo_hoy": false
   },
   {
@@ -394,7 +394,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -426,7 +426,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -459,7 +459,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-19",
    "dias_pendiente": 27,
-   "veces_ofrecida": 22,
+   "veces_ofrecida": 23,
    "nuevo_hoy": false
   },
   {
@@ -490,7 +490,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-11",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -520,7 +520,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -553,7 +553,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -583,7 +583,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-05",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -614,7 +614,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-11-20",
    "dias_pendiente": 26,
-   "veces_ofrecida": 21,
+   "veces_ofrecida": 22,
    "nuevo_hoy": false
   },
   {
@@ -652,7 +652,7 @@
    "motivo_situacion": "en plazo hasta el 2027-01-13",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -682,7 +682,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-04",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -715,7 +715,7 @@
    "motivo_situacion": "plazo 2026-12-20 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -746,7 +746,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -778,7 +778,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -822,7 +822,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-23",
    "dias_pendiente": 23,
-   "veces_ofrecida": 20,
+   "veces_ofrecida": 21,
    "nuevo_hoy": false
   },
   {
@@ -858,7 +858,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -892,7 +892,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-24",
    "dias_pendiente": 22,
-   "veces_ofrecida": 19,
+   "veces_ofrecida": 20,
    "nuevo_hoy": false
   },
   {
@@ -923,7 +923,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 17,
+   "veces_ofrecida": 18,
    "nuevo_hoy": false
   },
   {
@@ -971,7 +971,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-26",
    "dias_pendiente": 20,
-   "veces_ofrecida": 17,
+   "veces_ofrecida": 18,
    "nuevo_hoy": false
   },
   {
@@ -1001,7 +1001,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1033,7 +1033,7 @@
    "motivo_situacion": "plazo 2027-01-25 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1063,7 +1063,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1094,7 +1094,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-27",
    "dias_pendiente": 19,
-   "veces_ofrecida": 16,
+   "veces_ofrecida": 17,
    "nuevo_hoy": false
   },
   {
@@ -1135,7 +1135,7 @@
    "motivo_situacion": "plazo 2026-12-28 sin verificar en PLACSP",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1167,7 +1167,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1201,7 +1201,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-11-30",
    "dias_pendiente": 16,
-   "veces_ofrecida": 15,
+   "veces_ofrecida": 16,
    "nuevo_hoy": false
   },
   {
@@ -1235,7 +1235,7 @@
    "motivo_situacion": "plazo 2027-01-13 sin verificar en TED",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -1266,7 +1266,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -1300,7 +1300,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-02",
    "dias_pendiente": 14,
-   "veces_ofrecida": 14,
+   "veces_ofrecida": 15,
    "nuevo_hoy": false
   },
   {
@@ -1331,7 +1331,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-15",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -1363,7 +1363,7 @@
    "motivo_situacion": "plazo 2026-12-16 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -1399,7 +1399,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-03",
    "dias_pendiente": 13,
-   "veces_ofrecida": 13,
+   "veces_ofrecida": 14,
    "nuevo_hoy": false
   },
   {
@@ -1433,7 +1433,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false
   },
   {
@@ -1463,7 +1463,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-04",
    "dias_pendiente": 12,
-   "veces_ofrecida": 12,
+   "veces_ofrecida": 13,
    "nuevo_hoy": false
   },
   {
@@ -1495,7 +1495,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 11,
+   "veces_ofrecida": 12,
    "nuevo_hoy": false
   },
   {
@@ -1527,7 +1527,7 @@
    "motivo_situacion": "plazo 2027-01-14 sin verificar en TED",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 11,
+   "veces_ofrecida": 12,
    "nuevo_hoy": false
   },
   {
@@ -1558,7 +1558,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-07",
    "dias_pendiente": 9,
-   "veces_ofrecida": 11,
+   "veces_ofrecida": 12,
    "nuevo_hoy": false
   },
   {
@@ -1592,7 +1592,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -1626,7 +1626,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-03",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -1657,7 +1657,7 @@
    "motivo_situacion": "plazo 2026-12-23 sin verificar en TED",
    "primera_deteccion": "2026-12-08",
    "dias_pendiente": 8,
-   "veces_ofrecida": 10,
+   "veces_ofrecida": 11,
    "nuevo_hoy": false
   },
   {
@@ -1686,7 +1686,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1716,7 +1716,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1749,7 +1749,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1781,7 +1781,7 @@
    "motivo_situacion": "plazo 2026-12-18 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1813,7 +1813,7 @@
    "motivo_situacion": "plazo 2027-01-11 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1843,7 +1843,7 @@
    "motivo_situacion": "plazo 2026-12-22 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1875,7 +1875,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1908,7 +1908,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1939,7 +1939,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-10",
    "dias_pendiente": 6,
-   "veces_ofrecida": 8,
+   "veces_ofrecida": 9,
    "nuevo_hoy": false
   },
   {
@@ -1977,7 +1977,7 @@
    "motivo_situacion": "en plazo hasta el 2026-12-31",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2009,7 +2009,7 @@
    "motivo_situacion": "plazo 2026-12-21 sin verificar en PLACSP",
    "primera_deteccion": "2026-12-11",
    "dias_pendiente": 5,
-   "veces_ofrecida": 7,
+   "veces_ofrecida": 8,
    "nuevo_hoy": false
   },
   {
@@ -2047,7 +2047,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2085,7 +2085,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2123,7 +2123,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2152,7 +2152,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2183,7 +2183,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-14",
    "dias_pendiente": 2,
-   "veces_ofrecida": 6,
+   "veces_ofrecida": 7,
    "nuevo_hoy": false
   },
   {
@@ -2216,7 +2216,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2251,7 +2251,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2292,7 +2292,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2333,7 +2333,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2377,7 +2377,7 @@
    "motivo_situacion": "plazo vencido el 2025-08-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2418,7 +2418,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2459,7 +2459,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2500,7 +2500,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2541,7 +2541,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2582,7 +2582,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2623,7 +2623,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2667,7 +2667,7 @@
    "motivo_situacion": "plazo vencido el 2026-04-24",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2708,7 +2708,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2752,7 +2752,7 @@
    "motivo_situacion": "plazo vencido el 2026-05-18",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2793,7 +2793,7 @@
    "motivo_situacion": "sin plazo verificable",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2837,7 +2837,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-15",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2881,7 +2881,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-16",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2926,7 +2926,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-09",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -2970,7 +2970,7 @@
    "motivo_situacion": "plazo vencido el 2026-11-04",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -3015,7 +3015,7 @@
    "motivo_situacion": "plazo vencido el 2026-10-23",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -3059,7 +3059,7 @@
    "motivo_situacion": "plazo vencido el 2026-06-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -3103,7 +3103,7 @@
    "motivo_situacion": "plazo vencido el 2026-09-26",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -3146,7 +3146,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-14",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 2,
+   "veces_ofrecida": 3,
    "nuevo_hoy": false
   },
   {
@@ -3177,7 +3177,7 @@
    "motivo_situacion": "plazo vencido el 2026-12-07",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 5,
+   "veces_ofrecida": 6,
    "nuevo_hoy": false
   },
   {
@@ -3243,7 +3243,7 @@
    "motivo_situacion": "en plazo hasta el 2027-02-19",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 3,
+   "veces_ofrecida": 4,
    "nuevo_hoy": false
   },
   {
@@ -3304,7 +3304,7 @@
    "motivo_situacion": "en plazo hasta el 2027-01-28",
    "primera_deteccion": "2026-12-16",
    "dias_pendiente": 0,
-   "veces_ofrecida": 3,
+   "veces_ofrecida": 4,
    "nuevo_hoy": false
   }
  ],
@@ -3480,24 +3480,8 @@
    "situacion": "abierta"
   },
   {
-   "id": "ted:873333-2026",
-   "titulo": "España – Servicios de fotogrametría – Procesado de imágenes aéreas multivista con las ortorrectificación verdadera y generación de escenas 3D fotorrealistas de la zona central de la Comunidad de Madri",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
-  },
-  {
    "id": "ted:870700-2026",
    "titulo": "España – Servicios de asistencia técnica – SERVICIOS DE ASISTENCIA TECNICA PARA LA REALIZACION DEL PROTOCOLO DE INSPECCION DE VERTIDOS DE AGUAS RESIDUALES Y DE ASPECTOS AMBIENTALES DE LAS INSTALACIONE",
-   "fuente": "TED",
-   "puntuacion": 0,
-   "motivos": [],
-   "situacion": "adjudicada"
-  },
-  {
-   "id": "ted:872349-2026",
-   "titulo": "España – Servicios de consultoría en ingeniería civil – Contrato de servicios para la asistencia técnica para la redacción del estudio informativo Ronda Norte de los sistemas urbanos de Terrassa, Saba",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -3512,12 +3496,28 @@
    "situacion": "adjudicada"
   },
   {
+   "id": "ted:872349-2026",
+   "titulo": "España – Servicios de consultoría en ingeniería civil – Contrato de servicios para la asistencia técnica para la redacción del estudio informativo Ronda Norte de los sistemas urbanos de Terrassa, Saba",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
+  },
+  {
    "id": "ted:873521-2026",
    "titulo": "España – Servicios arqueológicos – Dirección y ejecución de los trabajos de excavación arqueológica en el yacimiento del Pla d'Almatà, en el municipio de Balaguer (2027-2028)",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "abierta"
+  },
+  {
+   "id": "ted:873333-2026",
+   "titulo": "España – Servicios de fotogrametría – Procesado de imágenes aéreas multivista con las ortorrectificación verdadera y generación de escenas 3D fotorrealistas de la zona central de la Comunidad de Madri",
+   "fuente": "TED",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "adjudicada"
   },
   {
    "id": "ted:872931-2026",
@@ -3576,16 +3576,16 @@
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:871488-2026",
-   "titulo": "Alemania – Equipamiento médico – 2 (zwei) Linearbeschleuniger Gesamtsysteme für die Strahlentherapie",
+   "id": "ted:872727-2026",
+   "titulo": "Alemania – Gasoductos – LN2 Supply System (IAF-01.2) - PR1226973-2050-P",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
    "situacion": "adjudicada"
   },
   {
-   "id": "ted:872727-2026",
-   "titulo": "Alemania – Gasoductos – LN2 Supply System (IAF-01.2) - PR1226973-2050-P",
+   "id": "ted:871488-2026",
+   "titulo": "Alemania – Equipamiento médico – 2 (zwei) Linearbeschleuniger Gesamtsysteme für die Strahlentherapie",
    "fuente": "TED",
    "puntuacion": 0,
    "motivos": [],
@@ -4290,6 +4290,49 @@
    "situacion": "desconocida"
   },
   {
+   "id": "clpu:09/2026 SU",
+   "titulo": "Contrato Basado en AM 12/2025 para el suministro e instalación de un sistema multimedia para la sala polivalente del CLPU",
+   "fuente": "CLPU",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "clpu:07/2026 SU",
+   "titulo": "Suministro de gas natural para el edificio M5",
+   "fuente": "CLPU",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "clpu:06/2026 SU",
+   "titulo": "Suministro e instalación de una estación de aceleración láser-plasma para electrones ultrarrápidos. Fase I: Desarrollo, suministro e instalación de un generador de pulsos eléctricos de alta tensión pe",
+   "fuente": "CLPU",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "clpu:05/2026 SE",
+   "titulo": "Servicios de mantenimiento preventivo y correctivo de equipos y sistemas de vacío",
+   "fuente": "CLPU",
+   "puntuacion": 0,
+   "motivos": [
+    "entorno extremo: vacio",
+    "veto (-3): mantenimiento"
+   ],
+   "situacion": "desconocida"
+  },
+  {
+   "id": "clpu:04/2026 SU",
+   "titulo": "Suministro e instalación de un sistema de control del láser VEGA actualizado para la operatividad conjunta de AREX-1 y AREX-2 del Consorcio del Centro de Láseres Pulsados (CLPU), susceptible de financ",
+   "fuente": "CLPU",
+   "puntuacion": 0,
+   "motivos": [],
+   "situacion": "desconocida"
+  },
+  {
    "id": "ted:874671-2026",
    "titulo": "España – Servicios integrados de ingeniería – Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española,",
    "fuente": "TED",
@@ -4373,58 +4416,6 @@
     "veto (-5): limpieza"
    ],
    "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-41215",
-   "titulo": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Concesión del servicio de cafetería-comedor para las sedes de Puerta de Hier",
-   "fuente": "BOE",
-   "puntuacion": -5,
-   "motivos": [
-    "organismo prioritario (consejo superior de investigaciones cientificas) ignorado: el objeto no aporta ninguna señal",
-    "veto (-5): comedor, cafeteria"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "boe:BOE-B-2026-41216",
-   "titulo": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Servicio de mantenimiento, conservación y limpieza de jardines y zonas verde",
-   "fuente": "BOE",
-   "puntuacion": -5,
-   "motivos": [
-    "organismo prioritario (consejo superior de investigaciones cientificas) ignorado: el objeto no aporta ninguna señal",
-    "veto (-5): mantenimiento, conservacion, limpieza"
-   ],
-   "situacion": "desconocida"
-  },
-  {
-   "id": "ted:871660-2026",
-   "titulo": "España – Servicios de instalación de equipos de distribución de electricidad – Trabajos de instalación, mantenimiento, reparación y desmontaje de infraestructuras eléctricas en diferentes actos y even",
-   "fuente": "TED",
-   "puntuacion": -5,
-   "motivos": [
-    "veto (-5): mantenimiento, reparacion"
-   ],
-   "situacion": "abierta"
-  },
-  {
-   "id": "ted:873770-2026",
-   "titulo": "España – Servicios de supervisión de obras – Servicio de control y vigilancia de las obras correspondientes al Proyecto 11/26 de mejora del Ramal de Guardamar del Segura. Depósito de Guardamar Rabosas",
-   "fuente": "TED",
-   "puntuacion": -5,
-   "motivos": [
-    "veto (-5): vigilancia"
-   ],
-   "situacion": "abierta"
-  },
-  {
-   "id": "ted:874243-2026",
-   "titulo": "España – Luces para alumbrado exterior – ECAU 03550/2026 Suministro de alumbrado ornamental de Navidad de la ciudad de Terrassa, y los trabajos de instalación, mantenimiento, desmontaje",
-   "fuente": "TED",
-   "puntuacion": -5,
-   "motivos": [
-    "veto (-5): mantenimiento"
-   ],
-   "situacion": "adjudicada"
   }
  ]
 }
